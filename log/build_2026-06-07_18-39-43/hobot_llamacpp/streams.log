@@ -1,0 +1,155 @@
+[0.030s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /root/hobot_llamacpp -DPLATFORM_S100=ON -DCMAKE_INSTALL_PREFIX=/root/hobot_llamacpp/install
+[0.055s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.337s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.385s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.389s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.402s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.423s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.446s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.510s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.514s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.683s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.776s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.830s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[0.860s] -- Found dnn_node: 2.6.1 (/opt/tros/humble/share/dnn_node/cmake)
+[0.863s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.887s] [0musing shared mem[0m
+[0.887s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[0.909s] [0mbuild platform S100[0m
+[0.909s] [0mPREFIX_PATH is s100[0m
+[0.909s] [0mSYS_ROOT is [0m
+[0.920s] -- Found Git: /usr/bin/git (found version "2.34.1") 
+[1.027s] -- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+[1.055s] -- CMAKE_SYSTEM_PROCESSOR: aarch64
+[1.058s] -- Including CPU backend
+[1.439s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[1.572s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.573s] -- Found OpenMP: TRUE (found version "4.5")  
+[1.573s] -- ARM detected
+[1.574s] -- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E
+[1.621s] -- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E - Failed
+[1.637s] -- Performing Test GGML_MACHINE_SUPPORTS_dotprod
+[2.208s] -- Performing Test GGML_MACHINE_SUPPORTS_dotprod - Success
+[2.209s] -- Performing Test GGML_MACHINE_SUPPORTS_i8mm
+[2.799s] -- Performing Test GGML_MACHINE_SUPPORTS_i8mm - Failed
+[2.800s] -- Performing Test GGML_MACHINE_SUPPORTS_noi8mm
+[2.925s] -- Performing Test GGML_MACHINE_SUPPORTS_noi8mm - Success
+[2.925s] -- Performing Test GGML_MACHINE_SUPPORTS_sve
+[3.091s] -- Performing Test GGML_MACHINE_SUPPORTS_sve - Failed
+[3.091s] -- Performing Test GGML_MACHINE_SUPPORTS_nosve
+[3.216s] -- Performing Test GGML_MACHINE_SUPPORTS_nosve - Success
+[3.216s] -- Performing Test GGML_MACHINE_SUPPORTS_sme
+[3.256s] -- Performing Test GGML_MACHINE_SUPPORTS_sme - Failed
+[3.257s] -- Performing Test GGML_MACHINE_SUPPORTS_nosme
+[3.295s] -- Performing Test GGML_MACHINE_SUPPORTS_nosme - Failed
+[3.313s] -- ARM feature DOTPROD enabled
+[3.313s] -- ARM feature FMA enabled
+[3.313s] -- ARM feature FP16_VECTOR_ARITHMETIC enabled
+[3.314s] -- Adding CPU backend variant ggml-cpu: -mcpu=cortex-a78ae+crypto+flagm+pauth+noprofile+nossbs+dotprod+noi8mm+nosve 
+[3.625s] -- Configuring done
+[3.693s] -- Generating done
+[3.712s] -- Build files have been written to: /root/hobot_llamacpp/build/hobot_llamacpp
+[3.728s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /root/hobot_llamacpp -DPLATFORM_S100=ON -DCMAKE_INSTALL_PREFIX=/root/hobot_llamacpp/install
+[3.732s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[3.815s] [  4%] [32mBuilding C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o[0m
+[3.815s] [  4%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o[0m
+[3.817s] [  8%] [32mBuilding C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o[0m
+[3.817s] [  8%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o[0m
+[3.817s] [ 11%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o[0m
+[7.453s] [ 13%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o[0m
+[15.081s] [ 15%] [32mBuilding C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o[0m
+[24.502s] [ 17%] [32m[1mLinking CXX shared library ../../../bin/libggml-base.so[0m
+[24.629s] [ 17%] Built target ggml-base
+[24.662s] [ 22%] [32mBuilding C object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o[0m
+[24.662s] [ 22%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o[0m
+[24.664s] [ 24%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu-hbm.cpp.o[0m
+[24.666s] [ 26%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu-aarch64.cpp.o[0m
+[24.700s] [ 28%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu-traits.cpp.o[0m
+[25.627s] [ 31%] [32mBuilding C object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu-quants.c.o[0m
+[25.628s] [ 33%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o[0m
+[26.402s] [ 35%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o[0m
+[26.406s] [ 37%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o[0m
+[34.685s] [ 40%] [32m[1mLinking CXX shared library ../../../bin/libggml-cpu.so[0m
+[34.812s] [ 40%] Built target ggml-cpu
+[34.845s] [ 42%] [32mBuilding CXX object llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o[0m
+[38.765s] [ 44%] [32m[1mLinking CXX shared library ../../../bin/libggml.so[0m
+[38.876s] [ 44%] Built target ggml
+[38.910s] [ 48%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-arch.cpp.o[0m
+[38.910s] [ 48%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-adapter.cpp.o[0m
+[38.910s] [ 51%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama.cpp.o[0m
+[39.928s] [ 53%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-context.cpp.o[0m
+[40.946s] [ 55%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-chat.cpp.o[0m
+[41.671s] [ 57%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-batch.cpp.o[0m
+[42.711s] [ 60%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-grammar.cpp.o[0m
+[43.121s] [ 62%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-hparams.cpp.o[0m
+[43.374s] [ 64%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-impl.cpp.o[0m
+[43.409s] [ 66%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o[0m
+[52.007s] [ 68%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-sampling.cpp.o[0m
+[56.957s] [ 71%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-vocab.cpp.o[0m
+[65.231s] [ 73%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/unicode.cpp.o[0m
+[82.037s] [ 75%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/unicode-data.cpp.o[0m
+[82.037s] [ 80%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-model.cpp.o[0m
+[82.038s] [ 80%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-quant.cpp.o[0m
+[83.792s] [ 84%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-mmap.cpp.o[0m
+[83.793s] [ 84%] [32mBuilding CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-model-loader.cpp.o[0m
+[92.572s] [ 86%] [32m[1mLinking CXX shared library ../../bin/libllama.so[0m
+[92.760s] [ 86%] Built target llama
+[92.781s] gmake[2]: *** No rule to make target '../../llama.cpp/build/common/libcommon.a', needed by 'hobot_llamacpp'.  Stop.
+[92.782s] gmake[2]: *** Waiting for unfinished jobs....
+[92.794s] [ 88%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/main.cpp.o[0m
+[101.160s] In file included from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:40[m[K,
+[101.160s]                  from [01m[K/root/hobot_llamacpp/src/main.cpp:17[m[K:
+[101.160s] [01m[K/root/hobot_llamacpp/include/cli.h:71:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid print_usage(int, char**)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[101.160s]    71 | static void [01;35m[Kprint_usage[m[K(int argc, char ** argv) {
+[101.160s]       |             [01;35m[K^~~~~~~~~~~[m[K
+[101.161s] [01m[K/root/hobot_llamacpp/include/cli.h:69:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kneed_insert_eot[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.161s]    69 | static bool [01;35m[Kneed_insert_eot[m[K = false;
+[101.162s]       |             [01;35m[K^~~~~~~~~~~~~~~[m[K
+[101.162s] [01m[K/root/hobot_llamacpp/include/cli.h:68:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kis_interacting[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.162s]    68 | static bool [01;35m[Kis_interacting[m[K  = false;
+[101.162s]       |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[101.162s] [01m[K/root/hobot_llamacpp/include/cli.h:67:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_output_tokens[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.162s]    67 | static std::vector<llama_token> * [01;35m[Kg_output_tokens[m[K;
+[101.163s]       |                                   [01;35m[K^~~~~~~~~~~~~~~[m[K
+[101.163s] [01m[K/root/hobot_llamacpp/include/cli.h:66:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_output_ss[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.163s]    66 | static std::ostringstream       * [01;35m[Kg_output_ss[m[K;
+[101.163s]       |                                   [01;35m[K^~~~~~~~~~~[m[K
+[101.163s] [01m[K/root/hobot_llamacpp/include/cli.h:65:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_input_tokens[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.163s]    65 | static std::vector<llama_token> * [01;35m[Kg_input_tokens[m[K;
+[101.163s]       |                                   [01;35m[K^~~~~~~~~~~~~~[m[K
+[101.163s] [01m[K/root/hobot_llamacpp/include/cli.h:64:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_params[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.164s]    64 | static common_params            * [01;35m[Kg_params[m[K;
+[101.164s]       |                                   [01;35m[K^~~~~~~~[m[K
+[101.164s] [01m[K/root/hobot_llamacpp/include/cli.h:63:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_smpl[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.164s]    63 | static common_sampler          ** [01;35m[Kg_smpl[m[K;
+[101.164s]       |                                   [01;35m[K^~~~~~[m[K
+[101.164s] [01m[K/root/hobot_llamacpp/include/cli.h:62:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_model[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.164s]    62 | static llama_model             ** [01;35m[Kg_model[m[K;
+[101.164s]       |                                   [01;35m[K^~~~~~~[m[K
+[101.165s] [01m[K/root/hobot_llamacpp/include/cli.h:61:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_ctx[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.165s]    61 | static llama_context           ** [01;35m[Kg_ctx[m[K;
+[101.165s]       |                                   [01;35m[K^~~~~[m[K
+[101.165s] [01m[K/root/hobot_llamacpp/include/cli.h:59:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KDEFAULT_SYSTEM_MESSAGE[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.165s]    59 | static const char * [01;35m[KDEFAULT_SYSTEM_MESSAGE[m[K = "You are a helpful assistant";
+[101.165s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[101.165s] [01m[K/root/hobot_llamacpp/include/cli.h:57:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_END[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.165s]    57 | static const char* [01;35m[KIMG_BASE64_TAG_END[m[K = "\">";
+[101.166s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[101.166s] [01m[K/root/hobot_llamacpp/include/cli.h:56:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_BEGIN[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[101.166s]    56 | static const char* [01;35m[KIMG_BASE64_TAG_BEGIN[m[K = "<img src=\"data:image/jpeg;base64,";
+[101.166s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[101.166s] In file included from [01m[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5[m[K,
+[101.166s]                  from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:36[m[K,
+[101.166s]                  from [01m[K/root/hobot_llamacpp/src/main.cpp:17[m[K:
+[101.167s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_ends_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[101.167s]   492 | static bool [01;35m[Kstring_ends_with[m[K(const std::string & str,
+[101.167s]       |             [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[101.167s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_starts_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[101.167s]   487 | static bool [01;35m[Kstring_starts_with[m[K(const std::string & str,
+[101.167s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[101.167s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::vector<BufferT> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>][m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[101.167s]   472 | std::vector<std::string> [01;35m[Kstring_split<std::string>[m[K(const std::string & input, char separator)
+[101.167s]       |                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[101.657s] gmake[1]: *** [CMakeFiles/Makefile2:226: CMakeFiles/hobot_llamacpp.dir/all] Error 2
+[101.657s] gmake: *** [Makefile:146: all] Error 2
+[101.660s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6

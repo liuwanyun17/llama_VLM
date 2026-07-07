@@ -1,0 +1,4 @@
+Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp

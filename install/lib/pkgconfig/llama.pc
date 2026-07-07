@@ -1,0 +1,10 @@
+prefix=/root/hobot_llamacpp/install
+exec_prefix=/root/hobot_llamacpp/install
+libdir=/root/hobot_llamacpp/install/lib
+includedir=/root/hobot_llamacpp/install/include
+
+Name: llama
+Description: Port of Facebook's LLaMA model in C/C++
+Version: 0.0.4749
+Libs: -L${libdir} -lggml -lggml-base -lllama
+Cflags: -I${includedir}

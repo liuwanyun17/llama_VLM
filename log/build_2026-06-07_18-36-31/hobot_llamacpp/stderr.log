@@ -1,0 +1,9 @@
+[0musing shared mem[0m
+[0mbuild platform S100[0m
+[0mPREFIX_PATH is s100[0m
+[0mSYS_ROOT is [0m
+[31mCMake Error at CMakeLists.txt:102 (add_subdirectory):
+  add_subdirectory given source "llama.cpp" which is not an existing
+  directory.
+
+[0m

@@ -1,0 +1,5 @@
+[ 17%] Built target ggml-base
+[ 40%] Built target ggml-cpu
+[ 44%] Built target ggml
+[ 86%] Built target llama
+[ 88%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o[0m

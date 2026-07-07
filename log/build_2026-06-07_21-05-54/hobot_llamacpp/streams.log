@@ -1,0 +1,106 @@
+[0.035s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /root/hobot_llamacpp -DCMAKE_INSTALL_PREFIX=/root/hobot_llamacpp/install
+[0.065s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.362s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.426s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.433s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.447s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.469s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.496s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.566s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.571s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.750s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.859s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.920s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[0.960s] -- Found dnn_node: 2.6.1 (/opt/tros/humble/share/dnn_node/cmake)
+[0.966s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.995s] [0musing shared mem[0m
+[0.996s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[1.023s] [0mbuild platform S100[0m
+[1.023s] [0mPREFIX_PATH is s100[0m
+[1.023s] [0mSYS_ROOT is [0m
+[1.141s] -- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+[1.183s] -- CMAKE_SYSTEM_PROCESSOR: aarch64
+[1.186s] -- Including CPU backend
+[1.191s] -- ARM detected
+[1.260s] -- ARM feature DOTPROD enabled
+[1.260s] -- ARM feature FMA enabled
+[1.261s] -- ARM feature FP16_VECTOR_ARITHMETIC enabled
+[1.261s] -- Adding CPU backend variant ggml-cpu: -mcpu=cortex-a78ae+crypto+flagm+pauth+noprofile+nossbs+dotprod+noi8mm+nosve 
+[1.567s] -- Configuring done
+[1.663s] -- Generating done
+[1.686s] -- Build files have been written to: /root/hobot_llamacpp/build/hobot_llamacpp
+[1.702s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /root/hobot_llamacpp -DCMAKE_INSTALL_PREFIX=/root/hobot_llamacpp/install
+[1.705s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[1.772s] [35m[1mConsolidate compiler generated dependencies of target ggml-base[0m
+[1.815s] [ 17%] Built target ggml-base
+[1.836s] [35m[1mConsolidate compiler generated dependencies of target ggml-cpu[0m
+[1.881s] [ 20%] [32m[1mLinking CXX shared library ../../../bin/libggml-cpu.so[0m
+[2.019s] [ 40%] Built target ggml-cpu
+[2.036s] [35m[1mConsolidate compiler generated dependencies of target ggml[0m
+[2.064s] [ 42%] [32m[1mLinking CXX shared library ../../../bin/libggml.so[0m
+[2.174s] [ 44%] Built target ggml
+[2.199s] [35m[1mConsolidate compiler generated dependencies of target llama[0m
+[2.281s] [ 46%] [32m[1mLinking CXX shared library ../../bin/libllama.so[0m
+[2.491s] [ 86%] Built target llama
+[2.517s] [35m[1mConsolidate compiler generated dependencies of target hobot_llamacpp[0m
+[2.619s] [ 88%] [32m[1mLinking CXX executable hobot_llamacpp[0m
+[3.907s] [100%] Built target hobot_llamacpp
+[3.926s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[3.942s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+[3.954s] -- Install configuration: "Release"
+[3.957s] -- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp
+[3.968s] -- Set runtime path of "/root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp" to ""
+[3.969s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config
+[3.969s] -- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg
+[3.969s] -- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt
+[3.970s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch
+[3.970s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py
+[3.970s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py
+[3.970s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py
+[3.971s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py
+[3.971s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/vlm_all_in_one.launch.py
+[3.971s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp
+[3.971s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp
+[3.971s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh
+[3.972s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv
+[3.972s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh
+[3.972s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv
+[3.972s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash
+[3.972s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh
+[3.972s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh
+[3.973s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv
+[3.973s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv
+[3.973s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp
+[3.973s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake
+[3.973s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake
+[3.973s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml
+[3.975s] -- Installing: /root/hobot_llamacpp/install/lib/libggml-cpu.so
+[3.978s] -- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml-cpu.so" to ""
+[3.979s] -- Installing: /root/hobot_llamacpp/install/lib/libggml.so
+[3.980s] -- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml.so" to ""
+[3.980s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cpu.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-alloc.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-backend.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-blas.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cann.h
+[3.981s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cuda.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-kompute.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-opt.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-metal.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-rpc.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-sycl.h
+[3.982s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-vulkan.h
+[3.983s] -- Up-to-date: /root/hobot_llamacpp/install/include/gguf.h
+[3.983s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-base.so
+[3.983s] -- Installing: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake
+[3.983s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake
+[3.985s] -- Installing: /root/hobot_llamacpp/install/lib/libllama.so
+[3.991s] -- Set runtime path of "/root/hobot_llamacpp/install/lib/libllama.so" to ""
+[3.991s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama.h
+[3.991s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama-cpp.h
+[3.992s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake
+[3.992s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake
+[3.992s] -- Up-to-date: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py
+[3.992s] -- Up-to-date: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc
+[3.994s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp

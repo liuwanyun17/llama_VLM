@@ -1,0 +1,71 @@
+[35m[1mConsolidate compiler generated dependencies of target ggml-base[0m
+[ 17%] Built target ggml-base
+[35m[1mConsolidate compiler generated dependencies of target ggml-cpu[0m
+[ 40%] Built target ggml-cpu
+[35m[1mConsolidate compiler generated dependencies of target ggml[0m
+[ 44%] Built target ggml
+[35m[1mConsolidate compiler generated dependencies of target llama[0m
+[ 86%] Built target llama
+[35m[1mConsolidate compiler generated dependencies of target hobot_llamacpp[0m
+[ 91%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o[0m
+[ 93%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/s100/image_utils.cpp.o[0m
+[ 91%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/cli.cpp.o[0m
+[ 95%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/s100/llama_cpp_parser.cpp.o[0m
+[ 97%] [32m[1mLinking CXX executable hobot_llamacpp[0m
+[100%] Built target hobot_llamacpp
+-- Install configuration: "Release"
+-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp
+-- Set runtime path of "/root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp" to ""
+-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config
+-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg
+-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py
+-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp
+-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv
+-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml
+-- Installing: /root/hobot_llamacpp/install/lib/libggml-cpu.so
+-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml-cpu.so" to ""
+-- Installing: /root/hobot_llamacpp/install/lib/libggml.so
+-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml.so" to ""
+-- Installing: /root/hobot_llamacpp/install/include/ggml.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-cpu.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-alloc.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-backend.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-blas.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-cann.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-cuda.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-kompute.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-opt.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-metal.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-rpc.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-sycl.h
+-- Installing: /root/hobot_llamacpp/install/include/ggml-vulkan.h
+-- Installing: /root/hobot_llamacpp/install/include/gguf.h
+-- Installing: /root/hobot_llamacpp/install/lib/libggml-base.so
+-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml-base.so" to ""
+-- Installing: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake
+-- Installing: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake
+-- Installing: /root/hobot_llamacpp/install/lib/libllama.so
+-- Set runtime path of "/root/hobot_llamacpp/install/lib/libllama.so" to ""
+-- Installing: /root/hobot_llamacpp/install/include/llama.h
+-- Installing: /root/hobot_llamacpp/install/include/llama-cpp.h
+-- Installing: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake
+-- Installing: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake
+-- Installing: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py
+-- Installing: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc

@@ -1,0 +1,63 @@
+[0.033s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[0.127s] [ 17%] Built target ggml-base
+[0.168s] [ 39%] Built target ggml-cpu
+[0.204s] [ 43%] Built target ggml
+[0.252s] [ 84%] Built target llama
+[0.308s] [100%] Built target hobot_llamacpp
+[0.327s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[0.344s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+[0.356s] -- Install configuration: "Release"
+[0.357s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp
+[0.357s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config
+[0.357s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg
+[0.357s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt
+[0.358s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch
+[0.358s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/vlm_bringup.launch.py
+[0.358s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py
+[0.358s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py
+[0.358s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__/vlm_bringup.launch.cpython-310.pyc
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp
+[0.359s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh
+[0.360s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv
+[0.360s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-cpu.so
+[0.361s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml.so
+[0.362s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml.h
+[0.362s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cpu.h
+[0.362s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-alloc.h
+[0.363s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-backend.h
+[0.363s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-blas.h
+[0.363s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cann.h
+[0.363s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cuda.h
+[0.363s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-kompute.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-opt.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-metal.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-rpc.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-sycl.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-vulkan.h
+[0.364s] -- Up-to-date: /root/hobot_llamacpp/install/include/gguf.h
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-base.so
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libllama.so
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama.h
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama-cpp.h
+[0.365s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake
+[0.366s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake
+[0.366s] -- Up-to-date: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py
+[0.366s] -- Up-to-date: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc
+[0.367s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp

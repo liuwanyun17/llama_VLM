@@ -1,0 +1,133 @@
+[0.034s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[0.128s] [ 17%] Built target ggml-base
+[0.170s] [ 39%] Built target ggml-cpu
+[0.207s] [ 43%] Built target ggml
+[0.258s] [ 84%] Built target llama
+[0.287s] [35m[1mConsolidate compiler generated dependencies of target hobot_llamacpp[0m
+[0.353s] [ 86%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o[0m
+[0.966s] In file included from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:26[m[K:
+[0.966s] [01m[K/root/hobot_llamacpp/include/image_utils.h:34:[m[K [01;35m[Kwarning: [m[K"ALIGN_64" redefined
+[0.967s]    34 | #define ALIGN_64(w) ALIGNED_2E(w, 64U)
+[0.967s]       | 
+[0.967s] In file included from [01m[K/opt/tros/humble/include/easy_dnn/model_infer_task.h:31[m[K,
+[0.967s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:33[m[K,
+[0.967s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node.h:22[m[K,
+[0.967s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:23[m[K:
+[0.967s] [01m[K/opt/tros/humble/include/easy_dnn/task.h:44:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[0.967s]    44 | #define ALIGN_64(value) ALIGN(value, 64)
+[0.968s]       | 
+[8.518s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::GetTextIndex(std::vector<std::__cxx11::basic_string<char> >&, std::vector<int>&, std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[8.518s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:274:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuser_prompt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.518s]   274 |       [01;35m[Kstd::vector<std::string>& user_prompt[m[K,
+[8.518s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[8.518s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:275:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kindexs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.519s]   275 |       [01;35m[Kstd::vector<int>& indexs[m[K,
+[8.519s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[8.519s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:276:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktarget_texts[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.519s]   276 |       [01;35m[Kstd::vector<std::string>& target_texts[m[K) {
+[8.519s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[8.710s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::Chat()[m[K’:
+[8.710s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:991:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_embd_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.711s]   991 |           int [01;35m[Kmax_embd_size[m[K = n_ctx - 4;
+[8.711s]       |               [01;35m[K^~~~~~~~~~~~~[m[K
+[8.712s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:1138:35:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.713s]  1138 |                 for (int j = 0; [01;35m[Kj < his_strings.size()[m[K; j++) {
+[8.713s]       |                                 [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[8.724s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:923:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_i[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.724s]   923 |   int [01;35m[Kga_i[m[K = 0;
+[8.724s]       |       [01;35m[K^~~~[m[K
+[8.725s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:926:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.725s]   926 |   const int [01;35m[Kga_w[m[K = params.grp_attn_w;
+[8.725s]       |             [01;35m[K^~~~[m[K
+[8.725s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:979:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.725s]   979 |   bool [01;35m[Kstart[m[K = true;
+[8.725s]       |        [01;35m[K^~~~~[m[K
+[8.725s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:984:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kis_repeat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.725s]   984 |   bool [01;35m[Kis_repeat[m[K = false;
+[8.726s]       |        [01;35m[K^~~~~~~~~[m[K
+[22.180s] In file included from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:41[m[K,
+[22.180s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[22.180s] [01m[K/root/hobot_llamacpp/include/cli.h:[m[K At global scope:
+[22.180s] [01m[K/root/hobot_llamacpp/include/cli.h:57:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_END[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[22.180s]    57 | static const char* [01;35m[KIMG_BASE64_TAG_END[m[K = "\">";
+[22.180s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[22.181s] [01m[K/root/hobot_llamacpp/include/cli.h:56:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_BEGIN[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[22.181s]    56 | static const char* [01;35m[KIMG_BASE64_TAG_BEGIN[m[K = "<img src=\"data:image/jpeg;base64,";
+[22.181s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[22.181s] In file included from [01m[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5[m[K,
+[22.181s]                  from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:37[m[K,
+[22.181s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[22.181s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_ends_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.181s]   492 | static bool [01;35m[Kstring_ends_with[m[K(const std::string & str,
+[22.182s]       |             [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[22.182s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_starts_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.182s]   487 | static bool [01;35m[Kstring_starts_with[m[K(const std::string & str,
+[22.182s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[22.182s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::vector<_RealType> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>][m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.182s]   472 | std::vector<std::string> [01;35m[Kstring_split<std::string>[m[K(const std::string & input, char separator)
+[22.182s]       |                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[51.186s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::Chat()[m[K’:
+[51.186s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:697:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Kargc[m[K’ is used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized-Wuninitialized]8;;[m[K]
+[51.186s]   697 |   if (![01;35m[Kcommon_params_parse(argc, argv, params, LLAMA_EXAMPLE_MAIN, print_usage)[m[K) {
+[51.186s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[51.187s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:697:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Kargv[m[K’ is used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized-Wuninitialized]8;;[m[K]
+[60.514s] [ 89%] [32m[1mLinking CXX executable hobot_llamacpp[0m
+[61.774s] [100%] Built target hobot_llamacpp
+[61.793s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[61.809s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+[61.823s] -- Install configuration: "Release"
+[61.824s] -- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp
+[61.832s] -- Set runtime path of "/root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp" to ""
+[61.832s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config
+[61.832s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/vlm_bringup.launch.py
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py
+[61.833s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__/vlm_bringup.launch.cpython-310.pyc
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh
+[61.834s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv
+[61.835s] -- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp
+[61.835s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake
+[61.836s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake
+[61.836s] -- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml
+[61.837s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-cpu.so
+[61.837s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml.so
+[61.837s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml.h
+[61.838s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cpu.h
+[61.838s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-alloc.h
+[61.838s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-backend.h
+[61.838s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-blas.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cann.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cuda.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-kompute.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-opt.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-metal.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-rpc.h
+[61.839s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-sycl.h
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/include/ggml-vulkan.h
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/include/gguf.h
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-base.so
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/lib/libllama.so
+[61.840s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama.h
+[61.841s] -- Up-to-date: /root/hobot_llamacpp/install/include/llama-cpp.h
+[61.841s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake
+[61.841s] -- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake
+[61.841s] -- Up-to-date: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py
+[61.841s] -- Up-to-date: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc
+[61.843s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp

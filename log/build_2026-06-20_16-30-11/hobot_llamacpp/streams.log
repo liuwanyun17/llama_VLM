@@ -1,0 +1,87 @@
+[0.040s] Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[0.172s] [ 17%] Built target ggml-base
+[0.214s] [ 39%] Built target ggml-cpu
+[0.253s] [ 43%] Built target ggml
+[0.304s] [ 84%] Built target llama
+[0.337s] [35m[1mConsolidate compiler generated dependencies of target hobot_llamacpp[0m
+[0.432s] [ 86%] [32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o[0m
+[1.285s] In file included from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:26[m[K:
+[1.286s] [01m[K/root/hobot_llamacpp/include/image_utils.h:34:[m[K [01;35m[Kwarning: [m[K"ALIGN_64" redefined
+[1.286s]    34 | #define ALIGN_64(w) ALIGNED_2E(w, 64U)
+[1.286s]       | 
+[1.286s] In file included from [01m[K/opt/tros/humble/include/easy_dnn/model_infer_task.h:31[m[K,
+[1.286s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:33[m[K,
+[1.286s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node.h:22[m[K,
+[1.286s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:23[m[K:
+[1.287s] [01m[K/opt/tros/humble/include/easy_dnn/task.h:44:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[1.287s]    44 | #define ALIGN_64(value) ALIGN(value, 64)
+[1.287s]       | 
+[9.127s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::GetTextIndex(std::vector<std::__cxx11::basic_string<char> >&, std::vector<int>&, std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[9.127s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:274:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuser_prompt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.127s]   274 |       [01;35m[Kstd::vector<std::string>& user_prompt[m[K,
+[9.127s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[9.128s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:275:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kindexs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.128s]   275 |       [01;35m[Kstd::vector<int>& indexs[m[K,
+[9.128s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[9.128s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:276:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktarget_texts[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.128s]   276 |       [01;35m[Kstd::vector<std::string>& target_texts[m[K) {
+[9.128s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[9.233s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kvoid LlamaCppNode::RosImgProcess(sensor_msgs::msg::Image_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[9.233s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:503:37:[m[K [01;31m[Kerror: [m[Kbinding reference of type ‘[01m[Kcv::Mat&[m[K’ to ‘[01m[Kconst cv::Mat[m[K’ discards qualifiers
+[9.233s]   503 |     cropImage(cv_img->image,[01;31m[Kcv_img->image[m[K);
+[9.233s]       |                             [01;31m[K~~~~~~~~^~~~~[m[K
+[9.233s] In file included from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:28[m[K:
+[9.233s] [01m[K/root/hobot_llamacpp/include/image_cropper.h:13:45:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kbool cropImage(const cv::Mat&, cv::Mat&)[m[K’
+[9.234s]    13 | bool cropImage(const cv::Mat& src, [01;36m[Kcv::Mat& dst[m[K);
+[9.234s]       |                                    [01;36m[K~~~~~~~~~^~~[m[K
+[9.234s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:511:37:[m[K [01;31m[Kerror: [m[Kbinding reference of type ‘[01m[Kcv::Mat&[m[K’ to ‘[01m[Kconst cv::Mat[m[K’ discards qualifiers
+[9.234s]   511 |     cropImage(cv_img->image,[01;31m[Kcv_img->image[m[K);
+[9.234s]       |                             [01;31m[K~~~~~~~~^~~~~[m[K
+[9.234s] In file included from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:28[m[K:
+[9.234s] [01m[K/root/hobot_llamacpp/include/image_cropper.h:13:45:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kbool cropImage(const cv::Mat&, cv::Mat&)[m[K’
+[9.235s]    13 | bool cropImage(const cv::Mat& src, [01;36m[Kcv::Mat& dst[m[K);
+[9.235s]       |                                    [01;36m[K~~~~~~~~~^~~[m[K
+[9.318s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::Chat()[m[K’:
+[9.318s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:989:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_embd_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.318s]   989 |           int [01;35m[Kmax_embd_size[m[K = n_ctx - 4;
+[9.318s]       |               [01;35m[K^~~~~~~~~~~~~[m[K
+[9.320s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:1136:35:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[9.320s]  1136 |                 for (int j = 0; [01;35m[Kj < his_strings.size()[m[K; j++) {
+[9.320s]       |                                 [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[9.332s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:921:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_i[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.332s]   921 |   int [01;35m[Kga_i[m[K = 0;
+[9.333s]       |       [01;35m[K^~~~[m[K
+[9.333s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:924:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.333s]   924 |   const int [01;35m[Kga_w[m[K = params.grp_attn_w;
+[9.333s]       |             [01;35m[K^~~~[m[K
+[9.333s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:977:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.333s]   977 |   bool [01;35m[Kstart[m[K = true;
+[9.333s]       |        [01;35m[K^~~~~[m[K
+[9.334s] [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:982:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kis_repeat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.334s]   982 |   bool [01;35m[Kis_repeat[m[K = false;
+[9.334s]       |        [01;35m[K^~~~~~~~~[m[K
+[22.666s] In file included from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:41[m[K,
+[22.666s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[22.666s] [01m[K/root/hobot_llamacpp/include/cli.h:[m[K At global scope:
+[22.666s] [01m[K/root/hobot_llamacpp/include/cli.h:57:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_END[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[22.667s]    57 | static const char* [01;35m[KIMG_BASE64_TAG_END[m[K = "\">";
+[22.667s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[22.667s] [01m[K/root/hobot_llamacpp/include/cli.h:56:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_BEGIN[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[22.667s]    56 | static const char* [01;35m[KIMG_BASE64_TAG_BEGIN[m[K = "<img src=\"data:image/jpeg;base64,";
+[22.667s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[22.667s] In file included from [01m[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5[m[K,
+[22.667s]                  from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:37[m[K,
+[22.667s]                  from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[22.668s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_ends_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.668s]   492 | static bool [01;35m[Kstring_ends_with[m[K(const std::string & str,
+[22.668s]       |             [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[22.668s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_starts_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.668s]   487 | static bool [01;35m[Kstring_starts_with[m[K(const std::string & str,
+[22.668s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[22.668s] [01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::vector<_RealType> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>][m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[22.668s]   472 | std::vector<std::string> [01;35m[Kstring_split<std::string>[m[K(const std::string & input, char separator)
+[22.669s]       |                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[22.692s] gmake[2]: *** [CMakeFiles/hobot_llamacpp.dir/build.make:104: CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o] Error 1
+[22.692s] gmake[1]: *** [CMakeFiles/Makefile2:226: CMakeFiles/hobot_llamacpp.dir/all] Error 2
+[22.693s] gmake: *** [Makefile:146: all] Error 2
+[22.695s] Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6

@@ -1,0 +1,816 @@
+[0.000000] (-) TimerEvent: {}
+[0.000621] (hobot_llamacpp) JobQueued: {'identifier': 'hobot_llamacpp', 'dependencies': OrderedDict()}
+[0.001166] (hobot_llamacpp) JobStarted: {'identifier': 'hobot_llamacpp'}
+[0.028561] (hobot_llamacpp) JobProgress: {'identifier': 'hobot_llamacpp', 'progress': 'cmake'}
+[0.030153] (hobot_llamacpp) JobProgress: {'identifier': 'hobot_llamacpp', 'progress': 'build'}
+[0.031444] (hobot_llamacpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/hobot_llamacpp/build/hobot_llamacpp', '--', '-j6', '-l6'], 'cwd': '/root/hobot_llamacpp/build/hobot_llamacpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'root'), ('SSH_CLIENT', '192.168.43.21 40540 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/extensions/git/dist/askpass.sh'), ('HOBOT_ROOTFS_DIR', '/usr/hobot'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/userdata/dev_ws/src/origincar/install/origincar_base/lib:/userdata/dev_ws/src/origincar/install/serial/lib:/userdata/dev_ws/src/origincar/install/origincar_msg/lib:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930/lib:/userdata/dev_ws/src/origincar/install/ackermann_msgs/lib:/root/ros2_ws/install/nodes/lib:/root/lidar_ws/install/lslidar_msgs/lib:/userdata/dev_ws/install/origincar_base/lib:/userdata/dev_ws/install/serial/lib:/userdata/dev_ws/install/origincar_msg/lib:/userdata/dev_ws/install/cobridge/lib:/userdata/dev_ws/install/ackermann_msgs/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/lib/:/usr/lib/aarch64-linux-gnu:/lib/aarch64-linux-gnu:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/lib/gstreamer'), ('BROWSER', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/llama.cpp'), ('TERM_PROGRAM_VERSION', '1.106.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/0/vscode-ipc-44af9eee-ccd2-417a-b56e-7d2074dfdb93.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('COLORTERM', 'truecolor'), ('DEBUGINFOD_URLS', ''), ('TROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/root/opencv_scan_matcher/install:/userdata/dev_ws/src/origincar/install:/userdata/dev_ws/install:/root/VLMmodel_ws/install:/root/qrcode_decoding/install:/root/lidar_ws/install:/root/slam_test_ws/install:/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/local/bin/colcon'), ('ROS_VERSION', '2'), ('OPENSSL_CONF', '/etc/ssl/openssl.cnf'), ('CLAUDE_CODE_SSE_PORT', '25730'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/bin/remote-cli:/root/bin:/opt/tros/humble/bin:/opt/ros/humble/bin:/root/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/hobot/bin:/app/bin:/middleware/bin:/var/busybox:/usr/local/sbin:/usr/local/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_INJECTION', '1'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/0/vscode-git-7b55dd088d.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/qrcode_decoding/install/qrcode_decoding:/root/opencv_scan_matcher/install/opencv_scan_matcher:/userdata/dev_ws/src/origincar/install/utils:/userdata/dev_ws/src/origincar/install/origincar_base:/userdata/dev_ws/src/origincar/install/serial:/userdata/dev_ws/src/origincar/install/origincar_msg:/userdata/dev_ws/src/origincar/install/origincar_description:/userdata/dev_ws/src/origincar/install/origincar_bringup:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930:/userdata/dev_ws/src/origincar/install/ackermann_msgs:/root/VLMmodel_ws/install/large_model:/root/ros2_ws/install/nodes:/root/ros2_ws/install/nav_pkg:/root/ros2_ws/install/nav_application:/root/lidar_ws/install/lslidar_driver:/root/lidar_ws/install/lslidar_msgs:/root/slam_test_ws/install/slam_pkg:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/serial:/userdata/dev_ws/install/rf2o_laser_odometry:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/cobridge:/userdata/dev_ws/install/ble_start:/userdata/dev_ws/install/ackermann_msgs:/opt/tros/humble:/opt/ros/humble'), ('VSCODE_STABLE', '1'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('GST_PLUGIN_PATH', '/usr/hobot/lib/gst-plugins'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('VSCODE_NONCE', '358577fd-9b42-48d1-9c46-c49d52006209'), ('PWD', '/root/hobot_llamacpp/build/hobot_llamacpp'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.43.21 40540 192.168.43.23 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/userdata/dev_ws/src/origincar/install/origincar_base/local/lib/python3.10/dist-packages:/userdata/dev_ws/src/origincar/install/origincar_msg/local/lib/python3.10/dist-packages:/userdata/dev_ws/src/origincar/install/ackermann_msgs/local/lib/python3.10/dist-packages:/root/VLMmodel_ws/install/large_model/lib/python3.10/site-packages:/root/lidar_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/userdata/dev_ws/build/voice_speaker_pkg:/userdata/dev_ws/install/voice_speaker_pkg/lib/python3.10/site-packages:/userdata/dev_ws/install/voice_pkg/lib/python3.10/site-packages:/userdata/dev_ws/install/origincar_base/local/lib/python3.10/dist-packages:/userdata/dev_ws/install/origincar_msg/local/lib/python3.10/dist-packages:/userdata/dev_ws/build/ble_start:/userdata/dev_ws/install/ble_start/lib/python3.10/site-packages:/userdata/dev_ws/install/ackermann_msgs/local/lib/python3.10/dist-packages:/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('TZ', 'CST-08:00'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('LD_HWCAP_MASK', '0x00000000'), ('CMAKE_PREFIX_PATH', '/root/qrcode_decoding/install/qrcode_decoding:/root/opencv_scan_matcher/install/opencv_scan_matcher:/userdata/dev_ws/src/origincar/install/utils:/userdata/dev_ws/src/origincar/install/origincar_base:/userdata/dev_ws/src/origincar/install/serial:/userdata/dev_ws/src/origincar/install/origincar_msg:/userdata/dev_ws/src/origincar/install/origincar_description:/userdata/dev_ws/src/origincar/install/origincar_bringup:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930:/userdata/dev_ws/src/origincar/install/ackermann_msgs:/root/ros2_ws/install/nodes:/root/ros2_ws/install/nav_pkg:/root/ros2_ws/install/nav_application:/root/lidar_ws/install/lslidar_driver:/root/lidar_ws/install/lslidar_msgs:/root/slam_test_ws/install/slam_pkg:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/serial:/userdata/dev_ws/install/rf2o_laser_odometry:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/cobridge:/userdata/dev_ws/install/ackermann_msgs:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[0.097617] (-) TimerEvent: {}
+[0.106989] (hobot_llamacpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ggml-base\x1b[0m\n'}
+[0.137257] (hobot_llamacpp) StdoutLine: {'line': b'[ 17%] Built target ggml-base\n'}
+[0.155776] (hobot_llamacpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ggml-cpu\x1b[0m\n'}
+[0.188008] (hobot_llamacpp) StdoutLine: {'line': b'[ 40%] Built target ggml-cpu\n'}
+[0.197725] (-) TimerEvent: {}
+[0.204396] (hobot_llamacpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ggml\x1b[0m\n'}
+[0.227400] (hobot_llamacpp) StdoutLine: {'line': b'[ 44%] Built target ggml\n'}
+[0.250264] (hobot_llamacpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target llama\x1b[0m\n'}
+[0.297867] (-) TimerEvent: {}
+[0.302167] (hobot_llamacpp) StdoutLine: {'line': b'[ 86%] Built target llama\n'}
+[0.321037] (hobot_llamacpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target hobot_llamacpp\x1b[0m\n'}
+[0.358388] (hobot_llamacpp) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/llamacpp_node.cpp.o\x1b[0m\n'}
+[0.358875] (hobot_llamacpp) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/s100/image_utils.cpp.o\x1b[0m\n'}
+[0.359265] (hobot_llamacpp) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/cli.cpp.o\x1b[0m\n'}
+[0.359715] (hobot_llamacpp) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object CMakeFiles/hobot_llamacpp.dir/src/s100/llama_cpp_parser.cpp.o\x1b[0m\n'}
+[0.398008] (-) TimerEvent: {}
+[0.498462] (-) TimerEvent: {}
+[0.598955] (-) TimerEvent: {}
+[0.699385] (-) TimerEvent: {}
+[0.799839] (-) TimerEvent: {}
+[0.900454] (-) TimerEvent: {}
+[0.993613] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/image_utils.cpp:21\x1b[m\x1b[K:\n'}
+[0.994413] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/image_utils.h:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"ALIGN_64" redefined\n'}
+[0.994631] (hobot_llamacpp) StderrLine: {'line': b'   34 | #define ALIGN_64(w) ALIGNED_2E(w, 64U)\n'}
+[0.994800] (hobot_llamacpp) StderrLine: {'line': b'      | \n'}
+[0.994939] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/tros/humble/include/easy_dnn/model_infer_task.h:31\x1b[m\x1b[K,\n'}
+[0.995074] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:33\x1b[m\x1b[K,\n'}
+[0.997476] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/include/image_utils.h:22\x1b[m\x1b[K,\n'}
+[0.997785] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/image_utils.cpp:21\x1b[m\x1b[K:\n'}
+[0.998246] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/tros/humble/include/easy_dnn/task.h:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[0.998674] (hobot_llamacpp) StderrLine: {'line': b'   44 | #define ALIGN_64(value) ALIGN(value, 64)\n'}
+[0.999753] (hobot_llamacpp) StderrLine: {'line': b'      | \n'}
+[1.000653] (-) TimerEvent: {}
+[1.017032] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:25\x1b[m\x1b[K:\n'}
+[1.017539] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/image_utils.h:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"ALIGN_64" redefined\n'}
+[1.017781] (hobot_llamacpp) StderrLine: {'line': b'   34 | #define ALIGN_64(w) ALIGNED_2E(w, 64U)\n'}
+[1.018036] (hobot_llamacpp) StderrLine: {'line': b'      | \n'}
+[1.018219] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/tros/humble/include/easy_dnn/model_infer_task.h:31\x1b[m\x1b[K,\n'}
+[1.018386] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:33\x1b[m\x1b[K,\n'}
+[1.018547] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node.h:22\x1b[m\x1b[K,\n'}
+[1.018693] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:23\x1b[m\x1b[K:\n'}
+[1.018835] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/tros/humble/include/easy_dnn/task.h:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[1.018983] (hobot_llamacpp) StderrLine: {'line': b'   44 | #define ALIGN_64(value) ALIGN(value, 64)\n'}
+[1.019121] (hobot_llamacpp) StderrLine: {'line': b'      | \n'}
+[1.100790] (-) TimerEvent: {}
+[1.201272] (-) TimerEvent: {}
+[1.301735] (-) TimerEvent: {}
+[1.402237] (-) TimerEvent: {}
+[1.502722] (-) TimerEvent: {}
+[1.603200] (-) TimerEvent: {}
+[1.703671] (-) TimerEvent: {}
+[1.804136] (-) TimerEvent: {}
+[1.904601] (-) TimerEvent: {}
+[2.005074] (-) TimerEvent: {}
+[2.105546] (-) TimerEvent: {}
+[2.206024] (-) TimerEvent: {}
+[2.306477] (-) TimerEvent: {}
+[2.406932] (-) TimerEvent: {}
+[2.507421] (-) TimerEvent: {}
+[2.608327] (-) TimerEvent: {}
+[2.708814] (-) TimerEvent: {}
+[2.809512] (-) TimerEvent: {}
+[2.909971] (-) TimerEvent: {}
+[3.010429] (-) TimerEvent: {}
+[3.110935] (-) TimerEvent: {}
+[3.211395] (-) TimerEvent: {}
+[3.311867] (-) TimerEvent: {}
+[3.412379] (-) TimerEvent: {}
+[3.513025] (-) TimerEvent: {}
+[3.613472] (-) TimerEvent: {}
+[3.714807] (-) TimerEvent: {}
+[3.815244] (-) TimerEvent: {}
+[3.915679] (-) TimerEvent: {}
+[4.016184] (-) TimerEvent: {}
+[4.116648] (-) TimerEvent: {}
+[4.217084] (-) TimerEvent: {}
+[4.317547] (-) TimerEvent: {}
+[4.417994] (-) TimerEvent: {}
+[4.518447] (-) TimerEvent: {}
+[4.618946] (-) TimerEvent: {}
+[4.719383] (-) TimerEvent: {}
+[4.819906] (-) TimerEvent: {}
+[4.920346] (-) TimerEvent: {}
+[5.020783] (-) TimerEvent: {}
+[5.121240] (-) TimerEvent: {}
+[5.221721] (-) TimerEvent: {}
+[5.232755] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic bool CLI::internvl2_eval_image_embed(llama_context*, const llava_image_embed*, int, int*, int*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.233126] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:20:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kpatch_size\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.233500] (hobot_llamacpp) StderrLine: {'line': b'   20 |   const int \x1b[01;35m\x1b[Kpatch_size\x1b[m\x1b[K = 14 * 2;\n'}
+[5.233788] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.237598] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kbool isChinese(const string&, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.237980] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:192:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kc2\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.238219] (hobot_llamacpp) StderrLine: {'line': b'  192 |   unsigned char \x1b[01;35m\x1b[Kc2\x1b[m\x1b[K = str[i + 1];\n'}
+[5.238381] (hobot_llamacpp) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~\x1b[m\x1b[K\n'}
+[5.238511] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:193:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kc3\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.238640] (hobot_llamacpp) StderrLine: {'line': b'  193 |   unsigned char \x1b[01;35m\x1b[Kc3\x1b[m\x1b[K = str[i + 2];\n'}
+[5.238758] (hobot_llamacpp) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~\x1b[m\x1b[K\n'}
+[5.244882] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic void CLI::internvl2_process_prompt(llava_context*, llava_image_embed*, common_params*, const string&, std::string&, rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> > >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.245203] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:288:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::__cxx11::basic_string<char> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.245373] (hobot_llamacpp) StderrLine: {'line': b'  288 |         for (int j = 0; \x1b[01;35m\x1b[Kj < his_strings.size()\x1b[m\x1b[K; j++) {\n'}
+[5.245592] (hobot_llamacpp) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.265066] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic llava_context* CLI::llava_init_context(common_params*, llama_model*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.265416] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:397:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kmodel_file_name\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.265619] (hobot_llamacpp) StderrLine: {'line': b'  397 |   const char * \x1b[01;35m\x1b[Kmodel_file_name\x1b[m\x1b[K = params->mmproj.c_str();\n'}
+[5.265763] (hobot_llamacpp) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.322554] (-) TimerEvent: {}
+[5.422979] (-) TimerEvent: {}
+[5.523505] (-) TimerEvent: {}
+[5.542650] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KLlamaCppParser::LlamaCppParser(const string&, const string&, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.543041] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:17:82:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksystem_prompt\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.543247] (hobot_llamacpp) StderrLine: {'line': b'   17 | LlamaCppParser::LlamaCppParser(const std::string& model_name, \x1b[01;35m\x1b[Kconst std::string& system_prompt\x1b[m\x1b[K, const int n_threads) {\n'}
+[5.543406] (hobot_llamacpp) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.548371] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kllava_image_embed* LlamaCppParser::GetEmbedding(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.549305] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:40:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Klength_tensors\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.549619] (hobot_llamacpp) StderrLine: {'line': b'   40 |   int \x1b[01;35m\x1b[Klength_tensors\x1b[m\x1b[K = 0;\n'}
+[5.549771] (hobot_llamacpp) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.623726] (-) TimerEvent: {}
+[5.724173] (-) TimerEvent: {}
+[5.824644] (-) TimerEvent: {}
+[5.925085] (-) TimerEvent: {}
+[6.025510] (-) TimerEvent: {}
+[6.125972] (-) TimerEvent: {}
+[6.226396] (-) TimerEvent: {}
+[6.326829] (-) TimerEvent: {}
+[6.427258] (-) TimerEvent: {}
+[6.527698] (-) TimerEvent: {}
+[6.628326] (-) TimerEvent: {}
+[6.688216] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/include/post_process/llama_cpp_parser.h:26\x1b[m\x1b[K,\n'}
+[6.688889] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:15\x1b[m\x1b[K:\n'}
+[6.689086] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:\x1b[m\x1b[K At global scope:\n'}
+[6.689229] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:71:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid print_usage(int, char**)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.689370] (hobot_llamacpp) StderrLine: {'line': b'   71 | static void \x1b[01;35m\x1b[Kprint_usage\x1b[m\x1b[K(int argc, char ** argv) {\n'}
+[6.689499] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.692274] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:69:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kneed_insert_eot\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.692566] (hobot_llamacpp) StderrLine: {'line': b'   69 | static bool \x1b[01;35m\x1b[Kneed_insert_eot\x1b[m\x1b[K = false;\n'}
+[6.692721] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.692847] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:68:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_interacting\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.693082] (hobot_llamacpp) StderrLine: {'line': b'   68 | static bool \x1b[01;35m\x1b[Kis_interacting\x1b[m\x1b[K  = false;\n'}
+[6.693221] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.693346] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:67:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_output_tokens\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.693479] (hobot_llamacpp) StderrLine: {'line': b'   67 | static std::vector<llama_token> * \x1b[01;35m\x1b[Kg_output_tokens\x1b[m\x1b[K;\n'}
+[6.693597] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.693714] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:66:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_output_ss\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.693836] (hobot_llamacpp) StderrLine: {'line': b'   66 | static std::ostringstream       * \x1b[01;35m\x1b[Kg_output_ss\x1b[m\x1b[K;\n'}
+[6.695390] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.695597] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:65:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_input_tokens\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.695761] (hobot_llamacpp) StderrLine: {'line': b'   65 | static std::vector<llama_token> * \x1b[01;35m\x1b[Kg_input_tokens\x1b[m\x1b[K;\n'}
+[6.695891] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.696011] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:64:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_params\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.696134] (hobot_llamacpp) StderrLine: {'line': b'   64 | static common_params            * \x1b[01;35m\x1b[Kg_params\x1b[m\x1b[K;\n'}
+[6.697820] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[6.698402] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:63:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_smpl\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.699871] (hobot_llamacpp) StderrLine: {'line': b'   63 | static common_sampler          ** \x1b[01;35m\x1b[Kg_smpl\x1b[m\x1b[K;\n'}
+[6.700035] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[6.700160] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:62:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_model\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.700288] (hobot_llamacpp) StderrLine: {'line': b'   62 | static llama_model             ** \x1b[01;35m\x1b[Kg_model\x1b[m\x1b[K;\n'}
+[6.700404] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[6.700520] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:61:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_ctx\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.701990] (hobot_llamacpp) StderrLine: {'line': b'   61 | static llama_context           ** \x1b[01;35m\x1b[Kg_ctx\x1b[m\x1b[K;\n'}
+[6.702441] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[6.702597] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:59:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KDEFAULT_SYSTEM_MESSAGE\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.702735] (hobot_llamacpp) StderrLine: {'line': b'   59 | static const char * \x1b[01;35m\x1b[KDEFAULT_SYSTEM_MESSAGE\x1b[m\x1b[K = "You are a helpful assistant";\n'}
+[6.704163] (hobot_llamacpp) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.704348] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:57:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.704501] (hobot_llamacpp) StderrLine: {'line': b'   57 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K = "\\">";\n'}
+[6.704629] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.704749] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:56:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.704869] (hobot_llamacpp) StderrLine: {'line': b'   56 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K = "<img src=\\"data:image/jpeg;base64,";\n'}
+[6.706211] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.706434] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5\x1b[m\x1b[K,\n'}
+[6.706581] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:35\x1b[m\x1b[K,\n'}
+[6.706713] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/include/post_process/llama_cpp_parser.h:26\x1b[m\x1b[K,\n'}
+[6.706844] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/s100/llama_cpp_parser.cpp:15\x1b[m\x1b[K:\n'}
+[6.706969] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_ends_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.707094] (hobot_llamacpp) StderrLine: {'line': b'  492 | static bool \x1b[01;35m\x1b[Kstring_ends_with\x1b[m\x1b[K(const std::string & str,\n'}
+[6.708543] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.708722] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_starts_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.708882] (hobot_llamacpp) StderrLine: {'line': b'  487 | static bool \x1b[01;35m\x1b[Kstring_starts_with\x1b[m\x1b[K(const std::string & str,\n'}
+[6.709015] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.709138] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::vector<BufferT> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>]\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.709265] (hobot_llamacpp) StderrLine: {'line': b'  472 | std::vector<std::string> \x1b[01;35m\x1b[Kstring_split<std::string>\x1b[m\x1b[K(const std::string & input, char separator)\n'}
+[6.710260] (hobot_llamacpp) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.728439] (-) TimerEvent: {}
+[6.828906] (-) TimerEvent: {}
+[6.929218] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:15\x1b[m\x1b[K:\n'}
+[6.929558] (-) TimerEvent: {}
+[6.929752] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:\x1b[m\x1b[K At global scope:\n'}
+[6.930479] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:71:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid print_usage(int, char**)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.930710] (hobot_llamacpp) StderrLine: {'line': b'   71 | static void \x1b[01;35m\x1b[Kprint_usage\x1b[m\x1b[K(int argc, char ** argv) {\n'}
+[6.930861] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.930993] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:69:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kneed_insert_eot\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.931257] (hobot_llamacpp) StderrLine: {'line': b'   69 | static bool \x1b[01;35m\x1b[Kneed_insert_eot\x1b[m\x1b[K = false;\n'}
+[6.931409] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.931539] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:68:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_interacting\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.931673] (hobot_llamacpp) StderrLine: {'line': b'   68 | static bool \x1b[01;35m\x1b[Kis_interacting\x1b[m\x1b[K  = false;\n'}
+[6.931798] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.931912] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:67:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_output_tokens\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.932035] (hobot_llamacpp) StderrLine: {'line': b'   67 | static std::vector<llama_token> * \x1b[01;35m\x1b[Kg_output_tokens\x1b[m\x1b[K;\n'}
+[6.932148] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.932355] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:66:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_output_ss\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.932492] (hobot_llamacpp) StderrLine: {'line': b'   66 | static std::ostringstream       * \x1b[01;35m\x1b[Kg_output_ss\x1b[m\x1b[K;\n'}
+[6.932612] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.932726] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:65:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_input_tokens\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.932845] (hobot_llamacpp) StderrLine: {'line': b'   65 | static std::vector<llama_token> * \x1b[01;35m\x1b[Kg_input_tokens\x1b[m\x1b[K;\n'}
+[6.932958] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.933077] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:64:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_params\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.933195] (hobot_llamacpp) StderrLine: {'line': b'   64 | static common_params            * \x1b[01;35m\x1b[Kg_params\x1b[m\x1b[K;\n'}
+[6.933365] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[6.933495] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:63:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_smpl\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.933644] (hobot_llamacpp) StderrLine: {'line': b'   63 | static common_sampler          ** \x1b[01;35m\x1b[Kg_smpl\x1b[m\x1b[K;\n'}
+[6.933775] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[6.933921] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:62:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_model\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.934066] (hobot_llamacpp) StderrLine: {'line': b'   62 | static llama_model             ** \x1b[01;35m\x1b[Kg_model\x1b[m\x1b[K;\n'}
+[6.934183] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[6.934296] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:61:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kg_ctx\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.934496] (hobot_llamacpp) StderrLine: {'line': b'   61 | static llama_context           ** \x1b[01;35m\x1b[Kg_ctx\x1b[m\x1b[K;\n'}
+[6.934644] (hobot_llamacpp) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[6.934766] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:59:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KDEFAULT_SYSTEM_MESSAGE\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.934891] (hobot_llamacpp) StderrLine: {'line': b'   59 | static const char * \x1b[01;35m\x1b[KDEFAULT_SYSTEM_MESSAGE\x1b[m\x1b[K = "You are a helpful assistant";\n'}
+[6.935007] (hobot_llamacpp) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.935122] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:57:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.935244] (hobot_llamacpp) StderrLine: {'line': b'   57 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K = "\\">";\n'}
+[6.936184] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.936388] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:56:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.936549] (hobot_llamacpp) StderrLine: {'line': b'   56 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K = "<img src=\\"data:image/jpeg;base64,";\n'}
+[6.936686] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.936811] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5\x1b[m\x1b[K,\n'}
+[6.937259] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:35\x1b[m\x1b[K,\n'}
+[6.937604] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/cli.cpp:15\x1b[m\x1b[K:\n'}
+[6.937762] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_ends_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.937950] (hobot_llamacpp) StderrLine: {'line': b'  492 | static bool \x1b[01;35m\x1b[Kstring_ends_with\x1b[m\x1b[K(const std::string & str,\n'}
+[6.938101] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.938229] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_starts_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.938445] (hobot_llamacpp) StderrLine: {'line': b'  487 | static bool \x1b[01;35m\x1b[Kstring_starts_with\x1b[m\x1b[K(const std::string & str,\n'}
+[6.938578] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.938704] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::vector<T> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>]\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.938836] (hobot_llamacpp) StderrLine: {'line': b'  472 | std::vector<std::string> \x1b[01;35m\x1b[Kstring_split<std::string>\x1b[m\x1b[K(const std::string & input, char separator)\n'}
+[6.938957] (hobot_llamacpp) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.029692] (-) TimerEvent: {}
+[7.130249] (-) TimerEvent: {}
+[7.230669] (-) TimerEvent: {}
+[7.331135] (-) TimerEvent: {}
+[7.431782] (-) TimerEvent: {}
+[7.532700] (-) TimerEvent: {}
+[7.633130] (-) TimerEvent: {}
+[7.733551] (-) TimerEvent: {}
+[7.834045] (-) TimerEvent: {}
+[7.895511] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint LlamaCppNode::GetTextIndex(std::vector<std::__cxx11::basic_string<char> >&, std::vector<int>&, std::vector<std::__cxx11::basic_string<char> >&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.895896] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:269:33:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kuser_prompt\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.896082] (hobot_llamacpp) StderrLine: {'line': b'  269 |       \x1b[01;35m\x1b[Kstd::vector<std::string>& user_prompt\x1b[m\x1b[K,\n'}
+[7.896221] (hobot_llamacpp) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.896345] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:270:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kindexs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.896475] (hobot_llamacpp) StderrLine: {'line': b'  270 |       \x1b[01;35m\x1b[Kstd::vector<int>& indexs\x1b[m\x1b[K,\n'}
+[7.896596] (hobot_llamacpp) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[7.896716] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:271:33:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktarget_texts\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.896844] (hobot_llamacpp) StderrLine: {'line': b'  271 |       \x1b[01;35m\x1b[Kstd::vector<std::string>& target_texts\x1b[m\x1b[K) {\n'}
+[7.896960] (hobot_llamacpp) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.934170] (-) TimerEvent: {}
+[8.034609] (-) TimerEvent: {}
+[8.055357] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint LlamaCppNode::Chat()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.055718] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:969:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kmax_embd_size\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.055934] (hobot_llamacpp) StderrLine: {'line': b'  969 |           int \x1b[01;35m\x1b[Kmax_embd_size\x1b[m\x1b[K = n_ctx - 4;\n'}
+[8.056088] (hobot_llamacpp) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.057609] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:1116:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::__cxx11::basic_string<char> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.057926] (hobot_llamacpp) StderrLine: {'line': b' 1116 |                 for (int j = 0; \x1b[01;35m\x1b[Kj < his_strings.size()\x1b[m\x1b[K; j++) {\n'}
+[8.058125] (hobot_llamacpp) StderrLine: {'line': b'      |                                 \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.070097] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:901:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kga_i\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.070567] (hobot_llamacpp) StderrLine: {'line': b'  901 |   int \x1b[01;35m\x1b[Kga_i\x1b[m\x1b[K = 0;\n'}
+[8.070739] (hobot_llamacpp) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[8.070915] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:904:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kga_w\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.071106] (hobot_llamacpp) StderrLine: {'line': b'  904 |   const int \x1b[01;35m\x1b[Kga_w\x1b[m\x1b[K = params.grp_attn_w;\n'}
+[8.071240] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[8.071406] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:957:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kstart\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.071591] (hobot_llamacpp) StderrLine: {'line': b'  957 |   bool \x1b[01;35m\x1b[Kstart\x1b[m\x1b[K = true;\n'}
+[8.071736] (hobot_llamacpp) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[8.071906] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:962:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kis_repeat\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.072038] (hobot_llamacpp) StderrLine: {'line': b'  962 |   bool \x1b[01;35m\x1b[Kis_repeat\x1b[m\x1b[K = false;\n'}
+[8.072154] (hobot_llamacpp) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[8.134722] (-) TimerEvent: {}
+[8.235182] (-) TimerEvent: {}
+[8.335614] (-) TimerEvent: {}
+[8.436046] (-) TimerEvent: {}
+[8.536483] (-) TimerEvent: {}
+[8.636930] (-) TimerEvent: {}
+[8.737373] (-) TimerEvent: {}
+[8.837825] (-) TimerEvent: {}
+[8.938339] (-) TimerEvent: {}
+[9.038783] (-) TimerEvent: {}
+[9.139222] (-) TimerEvent: {}
+[9.239632] (-) TimerEvent: {}
+[9.340064] (-) TimerEvent: {}
+[9.440490] (-) TimerEvent: {}
+[9.540923] (-) TimerEvent: {}
+[9.641350] (-) TimerEvent: {}
+[9.741781] (-) TimerEvent: {}
+[9.842251] (-) TimerEvent: {}
+[9.942688] (-) TimerEvent: {}
+[10.043119] (-) TimerEvent: {}
+[10.143558] (-) TimerEvent: {}
+[10.244044] (-) TimerEvent: {}
+[10.344497] (-) TimerEvent: {}
+[10.444927] (-) TimerEvent: {}
+[10.545366] (-) TimerEvent: {}
+[10.645801] (-) TimerEvent: {}
+[10.746286] (-) TimerEvent: {}
+[10.846729] (-) TimerEvent: {}
+[10.947194] (-) TimerEvent: {}
+[11.047622] (-) TimerEvent: {}
+[11.148048] (-) TimerEvent: {}
+[11.248492] (-) TimerEvent: {}
+[11.348928] (-) TimerEvent: {}
+[11.449335] (-) TimerEvent: {}
+[11.549792] (-) TimerEvent: {}
+[11.650215] (-) TimerEvent: {}
+[11.750649] (-) TimerEvent: {}
+[11.851076] (-) TimerEvent: {}
+[11.951496] (-) TimerEvent: {}
+[12.051910] (-) TimerEvent: {}
+[12.152343] (-) TimerEvent: {}
+[12.252795] (-) TimerEvent: {}
+[12.353223] (-) TimerEvent: {}
+[12.453666] (-) TimerEvent: {}
+[12.554112] (-) TimerEvent: {}
+[12.654534] (-) TimerEvent: {}
+[12.754965] (-) TimerEvent: {}
+[12.855392] (-) TimerEvent: {}
+[12.955823] (-) TimerEvent: {}
+[13.056233] (-) TimerEvent: {}
+[13.156666] (-) TimerEvent: {}
+[13.257124] (-) TimerEvent: {}
+[13.357561] (-) TimerEvent: {}
+[13.458014] (-) TimerEvent: {}
+[13.558466] (-) TimerEvent: {}
+[13.658906] (-) TimerEvent: {}
+[13.759355] (-) TimerEvent: {}
+[13.859796] (-) TimerEvent: {}
+[13.960234] (-) TimerEvent: {}
+[14.060673] (-) TimerEvent: {}
+[14.161115] (-) TimerEvent: {}
+[14.261550] (-) TimerEvent: {}
+[14.361992] (-) TimerEvent: {}
+[14.462435] (-) TimerEvent: {}
+[14.562873] (-) TimerEvent: {}
+[14.663284] (-) TimerEvent: {}
+[14.763727] (-) TimerEvent: {}
+[14.864137] (-) TimerEvent: {}
+[14.964577] (-) TimerEvent: {}
+[15.064987] (-) TimerEvent: {}
+[15.165437] (-) TimerEvent: {}
+[15.265848] (-) TimerEvent: {}
+[15.366312] (-) TimerEvent: {}
+[15.466720] (-) TimerEvent: {}
+[15.567145] (-) TimerEvent: {}
+[15.667588] (-) TimerEvent: {}
+[15.768058] (-) TimerEvent: {}
+[15.868460] (-) TimerEvent: {}
+[15.968903] (-) TimerEvent: {}
+[16.069356] (-) TimerEvent: {}
+[16.169823] (-) TimerEvent: {}
+[16.270284] (-) TimerEvent: {}
+[16.370720] (-) TimerEvent: {}
+[16.471152] (-) TimerEvent: {}
+[16.571563] (-) TimerEvent: {}
+[16.671995] (-) TimerEvent: {}
+[16.772407] (-) TimerEvent: {}
+[16.872840] (-) TimerEvent: {}
+[16.973299] (-) TimerEvent: {}
+[17.073712] (-) TimerEvent: {}
+[17.174288] (-) TimerEvent: {}
+[17.274698] (-) TimerEvent: {}
+[17.375151] (-) TimerEvent: {}
+[17.475557] (-) TimerEvent: {}
+[17.575999] (-) TimerEvent: {}
+[17.676410] (-) TimerEvent: {}
+[17.719875] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/include/llamacpp_node.h:40\x1b[m\x1b[K,\n'}
+[17.720371] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:26\x1b[m\x1b[K:\n'}
+[17.720563] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:\x1b[m\x1b[K At global scope:\n'}
+[17.720722] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:57:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[17.720866] (hobot_llamacpp) StderrLine: {'line': b'   57 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_END\x1b[m\x1b[K = "\\">";\n'}
+[17.720998] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.721119] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/include/cli.h:56:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[17.721244] (hobot_llamacpp) StderrLine: {'line': b'   56 | static const char* \x1b[01;35m\x1b[KIMG_BASE64_TAG_BEGIN\x1b[m\x1b[K = "<img src=\\"data:image/jpeg;base64,";\n'}
+[17.721360] (hobot_llamacpp) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.721473] (hobot_llamacpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5\x1b[m\x1b[K,\n'}
+[17.721584] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/include/llamacpp_node.h:36\x1b[m\x1b[K,\n'}
+[17.721696] (hobot_llamacpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:26\x1b[m\x1b[K:\n'}
+[17.721806] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_ends_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[17.721957] (hobot_llamacpp) StderrLine: {'line': b'  492 | static bool \x1b[01;35m\x1b[Kstring_ends_with\x1b[m\x1b[K(const std::string & str,\n'}
+[17.722080] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.722196] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool string_starts_with(const string&, const string&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[17.722313] (hobot_llamacpp) StderrLine: {'line': b'  487 | static bool \x1b[01;35m\x1b[Kstring_starts_with\x1b[m\x1b[K(const std::string & str,\n'}
+[17.722423] (hobot_llamacpp) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.722532] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::vector<_RealType> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>]\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[17.722648] (hobot_llamacpp) StderrLine: {'line': b'  472 | std::vector<std::string> \x1b[01;35m\x1b[Kstring_split<std::string>\x1b[m\x1b[K(const std::string & input, char separator)\n'}
+[17.722758] (hobot_llamacpp) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.776528] (-) TimerEvent: {}
+[17.876970] (-) TimerEvent: {}
+[17.977377] (-) TimerEvent: {}
+[18.077783] (-) TimerEvent: {}
+[18.178258] (-) TimerEvent: {}
+[18.278713] (-) TimerEvent: {}
+[18.379146] (-) TimerEvent: {}
+[18.479551] (-) TimerEvent: {}
+[18.579978] (-) TimerEvent: {}
+[18.680389] (-) TimerEvent: {}
+[18.780823] (-) TimerEvent: {}
+[18.881234] (-) TimerEvent: {}
+[18.981671] (-) TimerEvent: {}
+[19.082128] (-) TimerEvent: {}
+[19.182564] (-) TimerEvent: {}
+[19.283037] (-) TimerEvent: {}
+[19.383496] (-) TimerEvent: {}
+[19.483911] (-) TimerEvent: {}
+[19.584362] (-) TimerEvent: {}
+[19.684789] (-) TimerEvent: {}
+[19.785258] (-) TimerEvent: {}
+[19.885671] (-) TimerEvent: {}
+[19.986120] (-) TimerEvent: {}
+[20.086536] (-) TimerEvent: {}
+[20.186972] (-) TimerEvent: {}
+[20.287388] (-) TimerEvent: {}
+[20.387821] (-) TimerEvent: {}
+[20.488238] (-) TimerEvent: {}
+[20.588685] (-) TimerEvent: {}
+[20.689106] (-) TimerEvent: {}
+[20.789739] (-) TimerEvent: {}
+[20.890216] (-) TimerEvent: {}
+[20.990677] (-) TimerEvent: {}
+[21.091092] (-) TimerEvent: {}
+[21.191569] (-) TimerEvent: {}
+[21.292004] (-) TimerEvent: {}
+[21.392468] (-) TimerEvent: {}
+[21.492881] (-) TimerEvent: {}
+[21.593360] (-) TimerEvent: {}
+[21.693781] (-) TimerEvent: {}
+[21.794304] (-) TimerEvent: {}
+[21.894728] (-) TimerEvent: {}
+[21.995252] (-) TimerEvent: {}
+[22.095684] (-) TimerEvent: {}
+[22.196146] (-) TimerEvent: {}
+[22.296567] (-) TimerEvent: {}
+[22.396999] (-) TimerEvent: {}
+[22.497407] (-) TimerEvent: {}
+[22.597842] (-) TimerEvent: {}
+[22.698264] (-) TimerEvent: {}
+[22.798698] (-) TimerEvent: {}
+[22.899105] (-) TimerEvent: {}
+[22.999537] (-) TimerEvent: {}
+[23.099950] (-) TimerEvent: {}
+[23.200378] (-) TimerEvent: {}
+[23.300793] (-) TimerEvent: {}
+[23.401237] (-) TimerEvent: {}
+[23.501649] (-) TimerEvent: {}
+[23.602114] (-) TimerEvent: {}
+[23.702529] (-) TimerEvent: {}
+[23.802969] (-) TimerEvent: {}
+[23.903592] (-) TimerEvent: {}
+[24.004025] (-) TimerEvent: {}
+[24.104472] (-) TimerEvent: {}
+[24.204917] (-) TimerEvent: {}
+[24.305378] (-) TimerEvent: {}
+[24.405823] (-) TimerEvent: {}
+[24.506288] (-) TimerEvent: {}
+[24.606717] (-) TimerEvent: {}
+[24.707152] (-) TimerEvent: {}
+[24.807585] (-) TimerEvent: {}
+[24.907993] (-) TimerEvent: {}
+[25.008425] (-) TimerEvent: {}
+[25.108855] (-) TimerEvent: {}
+[25.209480] (-) TimerEvent: {}
+[25.309963] (-) TimerEvent: {}
+[25.410421] (-) TimerEvent: {}
+[25.510862] (-) TimerEvent: {}
+[25.611301] (-) TimerEvent: {}
+[25.711737] (-) TimerEvent: {}
+[25.812184] (-) TimerEvent: {}
+[25.912596] (-) TimerEvent: {}
+[26.013013] (-) TimerEvent: {}
+[26.113460] (-) TimerEvent: {}
+[26.213886] (-) TimerEvent: {}
+[26.314354] (-) TimerEvent: {}
+[26.414773] (-) TimerEvent: {}
+[26.515210] (-) TimerEvent: {}
+[26.615634] (-) TimerEvent: {}
+[26.716081] (-) TimerEvent: {}
+[26.816530] (-) TimerEvent: {}
+[26.916969] (-) TimerEvent: {}
+[27.017369] (-) TimerEvent: {}
+[27.117802] (-) TimerEvent: {}
+[27.218261] (-) TimerEvent: {}
+[27.318706] (-) TimerEvent: {}
+[27.419163] (-) TimerEvent: {}
+[27.519591] (-) TimerEvent: {}
+[27.620004] (-) TimerEvent: {}
+[27.720427] (-) TimerEvent: {}
+[27.820838] (-) TimerEvent: {}
+[27.921268] (-) TimerEvent: {}
+[28.021676] (-) TimerEvent: {}
+[28.122150] (-) TimerEvent: {}
+[28.222588] (-) TimerEvent: {}
+[28.323050] (-) TimerEvent: {}
+[28.423459] (-) TimerEvent: {}
+[28.523894] (-) TimerEvent: {}
+[28.624295] (-) TimerEvent: {}
+[28.724744] (-) TimerEvent: {}
+[28.825158] (-) TimerEvent: {}
+[28.925610] (-) TimerEvent: {}
+[29.026022] (-) TimerEvent: {}
+[29.126453] (-) TimerEvent: {}
+[29.226869] (-) TimerEvent: {}
+[29.327330] (-) TimerEvent: {}
+[29.427749] (-) TimerEvent: {}
+[29.528182] (-) TimerEvent: {}
+[29.628591] (-) TimerEvent: {}
+[29.729026] (-) TimerEvent: {}
+[29.829498] (-) TimerEvent: {}
+[29.929956] (-) TimerEvent: {}
+[30.002956] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffff8783aa10>) ParallelStatus: {'processing': ('hobot_llamacpp',)}
+[30.030067] (-) TimerEvent: {}
+[30.130532] (-) TimerEvent: {}
+[30.230957] (-) TimerEvent: {}
+[30.331395] (-) TimerEvent: {}
+[30.431806] (-) TimerEvent: {}
+[30.532240] (-) TimerEvent: {}
+[30.632675] (-) TimerEvent: {}
+[30.733113] (-) TimerEvent: {}
+[30.833576] (-) TimerEvent: {}
+[30.933995] (-) TimerEvent: {}
+[31.034484] (-) TimerEvent: {}
+[31.134904] (-) TimerEvent: {}
+[31.235333] (-) TimerEvent: {}
+[31.335791] (-) TimerEvent: {}
+[31.436215] (-) TimerEvent: {}
+[31.536663] (-) TimerEvent: {}
+[31.637077] (-) TimerEvent: {}
+[31.737522] (-) TimerEvent: {}
+[31.837958] (-) TimerEvent: {}
+[31.938415] (-) TimerEvent: {}
+[32.038842] (-) TimerEvent: {}
+[32.139251] (-) TimerEvent: {}
+[32.239664] (-) TimerEvent: {}
+[32.340081] (-) TimerEvent: {}
+[32.440509] (-) TimerEvent: {}
+[32.540923] (-) TimerEvent: {}
+[32.641342] (-) TimerEvent: {}
+[32.741762] (-) TimerEvent: {}
+[32.842210] (-) TimerEvent: {}
+[32.942662] (-) TimerEvent: {}
+[33.043123] (-) TimerEvent: {}
+[33.143568] (-) TimerEvent: {}
+[33.244012] (-) TimerEvent: {}
+[33.344435] (-) TimerEvent: {}
+[33.444878] (-) TimerEvent: {}
+[33.545301] (-) TimerEvent: {}
+[33.645754] (-) TimerEvent: {}
+[33.746222] (-) TimerEvent: {}
+[33.846682] (-) TimerEvent: {}
+[33.947085] (-) TimerEvent: {}
+[34.047537] (-) TimerEvent: {}
+[34.147958] (-) TimerEvent: {}
+[34.248418] (-) TimerEvent: {}
+[34.348829] (-) TimerEvent: {}
+[34.449499] (-) TimerEvent: {}
+[34.549961] (-) TimerEvent: {}
+[34.650419] (-) TimerEvent: {}
+[34.750835] (-) TimerEvent: {}
+[34.851299] (-) TimerEvent: {}
+[34.951717] (-) TimerEvent: {}
+[35.052173] (-) TimerEvent: {}
+[35.152589] (-) TimerEvent: {}
+[35.253054] (-) TimerEvent: {}
+[35.353473] (-) TimerEvent: {}
+[35.453984] (-) TimerEvent: {}
+[35.554394] (-) TimerEvent: {}
+[35.654847] (-) TimerEvent: {}
+[35.755261] (-) TimerEvent: {}
+[35.855722] (-) TimerEvent: {}
+[35.956135] (-) TimerEvent: {}
+[36.056577] (-) TimerEvent: {}
+[36.157017] (-) TimerEvent: {}
+[36.257460] (-) TimerEvent: {}
+[36.357892] (-) TimerEvent: {}
+[36.458348] (-) TimerEvent: {}
+[36.558763] (-) TimerEvent: {}
+[36.659208] (-) TimerEvent: {}
+[36.759629] (-) TimerEvent: {}
+[36.860093] (-) TimerEvent: {}
+[36.960525] (-) TimerEvent: {}
+[37.060979] (-) TimerEvent: {}
+[37.161408] (-) TimerEvent: {}
+[37.261855] (-) TimerEvent: {}
+[37.362297] (-) TimerEvent: {}
+[37.462751] (-) TimerEvent: {}
+[37.563220] (-) TimerEvent: {}
+[37.663845] (-) TimerEvent: {}
+[37.764261] (-) TimerEvent: {}
+[37.864707] (-) TimerEvent: {}
+[37.965148] (-) TimerEvent: {}
+[38.065593] (-) TimerEvent: {}
+[38.166171] (-) TimerEvent: {}
+[38.266610] (-) TimerEvent: {}
+[38.367051] (-) TimerEvent: {}
+[38.467486] (-) TimerEvent: {}
+[38.567940] (-) TimerEvent: {}
+[38.668408] (-) TimerEvent: {}
+[38.768824] (-) TimerEvent: {}
+[38.869285] (-) TimerEvent: {}
+[38.969693] (-) TimerEvent: {}
+[39.070370] (-) TimerEvent: {}
+[39.170810] (-) TimerEvent: {}
+[39.271280] (-) TimerEvent: {}
+[39.371709] (-) TimerEvent: {}
+[39.472173] (-) TimerEvent: {}
+[39.572582] (-) TimerEvent: {}
+[39.673085] (-) TimerEvent: {}
+[39.773529] (-) TimerEvent: {}
+[39.874015] (-) TimerEvent: {}
+[39.974425] (-) TimerEvent: {}
+[40.074886] (-) TimerEvent: {}
+[40.175350] (-) TimerEvent: {}
+[40.275825] (-) TimerEvent: {}
+[40.376277] (-) TimerEvent: {}
+[40.476735] (-) TimerEvent: {}
+[40.577152] (-) TimerEvent: {}
+[40.677560] (-) TimerEvent: {}
+[40.778012] (-) TimerEvent: {}
+[40.878445] (-) TimerEvent: {}
+[40.978853] (-) TimerEvent: {}
+[41.079275] (-) TimerEvent: {}
+[41.179684] (-) TimerEvent: {}
+[41.280090] (-) TimerEvent: {}
+[41.380498] (-) TimerEvent: {}
+[41.480923] (-) TimerEvent: {}
+[41.581343] (-) TimerEvent: {}
+[41.681757] (-) TimerEvent: {}
+[41.782201] (-) TimerEvent: {}
+[41.882627] (-) TimerEvent: {}
+[41.983080] (-) TimerEvent: {}
+[42.083494] (-) TimerEvent: {}
+[42.183963] (-) TimerEvent: {}
+[42.284377] (-) TimerEvent: {}
+[42.384848] (-) TimerEvent: {}
+[42.485275] (-) TimerEvent: {}
+[42.585726] (-) TimerEvent: {}
+[42.686187] (-) TimerEvent: {}
+[42.738274] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint LlamaCppNode::Chat()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[42.738689] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:675:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kargc\x1b[m\x1b[K\xe2\x80\x99 is used uninitialized [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized\x07-Wuninitialized\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[42.738891] (hobot_llamacpp) StderrLine: {'line': b'  675 |   if (!\x1b[01;35m\x1b[Kcommon_params_parse(argc, argv, params, LLAMA_EXAMPLE_MAIN, print_usage)\x1b[m\x1b[K) {\n'}
+[42.739045] (hobot_llamacpp) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.739182] (hobot_llamacpp) StderrLine: {'line': b'\x1b[01m\x1b[K/root/hobot_llamacpp/src/llamacpp_node.cpp:675:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kargv\x1b[m\x1b[K\xe2\x80\x99 is used uninitialized [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized\x07-Wuninitialized\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[42.786305] (-) TimerEvent: {}
+[42.886738] (-) TimerEvent: {}
+[42.987152] (-) TimerEvent: {}
+[43.087582] (-) TimerEvent: {}
+[43.187987] (-) TimerEvent: {}
+[43.288416] (-) TimerEvent: {}
+[43.388828] (-) TimerEvent: {}
+[43.489257] (-) TimerEvent: {}
+[43.589659] (-) TimerEvent: {}
+[43.690151] (-) TimerEvent: {}
+[43.790576] (-) TimerEvent: {}
+[43.891260] (-) TimerEvent: {}
+[43.991669] (-) TimerEvent: {}
+[44.092117] (-) TimerEvent: {}
+[44.192527] (-) TimerEvent: {}
+[44.292988] (-) TimerEvent: {}
+[44.393417] (-) TimerEvent: {}
+[44.493854] (-) TimerEvent: {}
+[44.594286] (-) TimerEvent: {}
+[44.694750] (-) TimerEvent: {}
+[44.795160] (-) TimerEvent: {}
+[44.895613] (-) TimerEvent: {}
+[44.996017] (-) TimerEvent: {}
+[45.096449] (-) TimerEvent: {}
+[45.196861] (-) TimerEvent: {}
+[45.297324] (-) TimerEvent: {}
+[45.397742] (-) TimerEvent: {}
+[45.498193] (-) TimerEvent: {}
+[45.598594] (-) TimerEvent: {}
+[45.699030] (-) TimerEvent: {}
+[45.799440] (-) TimerEvent: {}
+[45.899873] (-) TimerEvent: {}
+[46.000285] (-) TimerEvent: {}
+[46.100727] (-) TimerEvent: {}
+[46.201144] (-) TimerEvent: {}
+[46.301573] (-) TimerEvent: {}
+[46.401980] (-) TimerEvent: {}
+[46.502450] (-) TimerEvent: {}
+[46.602870] (-) TimerEvent: {}
+[46.703304] (-) TimerEvent: {}
+[46.803752] (-) TimerEvent: {}
+[46.904389] (-) TimerEvent: {}
+[47.004822] (-) TimerEvent: {}
+[47.105263] (-) TimerEvent: {}
+[47.205705] (-) TimerEvent: {}
+[47.306165] (-) TimerEvent: {}
+[47.406594] (-) TimerEvent: {}
+[47.507024] (-) TimerEvent: {}
+[47.607461] (-) TimerEvent: {}
+[47.707898] (-) TimerEvent: {}
+[47.808330] (-) TimerEvent: {}
+[47.908758] (-) TimerEvent: {}
+[48.009203] (-) TimerEvent: {}
+[48.109647] (-) TimerEvent: {}
+[48.210101] (-) TimerEvent: {}
+[48.310540] (-) TimerEvent: {}
+[48.410988] (-) TimerEvent: {}
+[48.511429] (-) TimerEvent: {}
+[48.611868] (-) TimerEvent: {}
+[48.712307] (-) TimerEvent: {}
+[48.812760] (-) TimerEvent: {}
+[48.913215] (-) TimerEvent: {}
+[49.013671] (-) TimerEvent: {}
+[49.114113] (-) TimerEvent: {}
+[49.214714] (-) TimerEvent: {}
+[49.315148] (-) TimerEvent: {}
+[49.415595] (-) TimerEvent: {}
+[49.516038] (-) TimerEvent: {}
+[49.616470] (-) TimerEvent: {}
+[49.716899] (-) TimerEvent: {}
+[49.817364] (-) TimerEvent: {}
+[49.917815] (-) TimerEvent: {}
+[50.018286] (-) TimerEvent: {}
+[50.118722] (-) TimerEvent: {}
+[50.219158] (-) TimerEvent: {}
+[50.319605] (-) TimerEvent: {}
+[50.420028] (-) TimerEvent: {}
+[50.520465] (-) TimerEvent: {}
+[50.620881] (-) TimerEvent: {}
+[50.721318] (-) TimerEvent: {}
+[50.739144] (hobot_llamacpp) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable hobot_llamacpp\x1b[0m\n'}
+[50.821438] (-) TimerEvent: {}
+[50.921933] (-) TimerEvent: {}
+[51.022382] (-) TimerEvent: {}
+[51.122873] (-) TimerEvent: {}
+[51.223333] (-) TimerEvent: {}
+[51.323792] (-) TimerEvent: {}
+[51.424294] (-) TimerEvent: {}
+[51.524791] (-) TimerEvent: {}
+[51.625196] (-) TimerEvent: {}
+[51.725667] (-) TimerEvent: {}
+[51.826103] (-) TimerEvent: {}
+[51.926527] (-) TimerEvent: {}
+[52.026964] (-) TimerEvent: {}
+[52.106459] (hobot_llamacpp) StdoutLine: {'line': b'[100%] Built target hobot_llamacpp\n'}
+[52.125105] (hobot_llamacpp) CommandEnded: {'returncode': 0}
+[52.126346] (hobot_llamacpp) JobProgress: {'identifier': 'hobot_llamacpp', 'progress': 'install'}
+[52.127065] (-) TimerEvent: {}
+[52.141940] (hobot_llamacpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/hobot_llamacpp/build/hobot_llamacpp'], 'cwd': '/root/hobot_llamacpp/build/hobot_llamacpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'root'), ('SSH_CLIENT', '192.168.43.21 40540 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/extensions/git/dist/askpass.sh'), ('HOBOT_ROOTFS_DIR', '/usr/hobot'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/userdata/dev_ws/src/origincar/install/origincar_base/lib:/userdata/dev_ws/src/origincar/install/serial/lib:/userdata/dev_ws/src/origincar/install/origincar_msg/lib:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930/lib:/userdata/dev_ws/src/origincar/install/ackermann_msgs/lib:/root/ros2_ws/install/nodes/lib:/root/lidar_ws/install/lslidar_msgs/lib:/userdata/dev_ws/install/origincar_base/lib:/userdata/dev_ws/install/serial/lib:/userdata/dev_ws/install/origincar_msg/lib:/userdata/dev_ws/install/cobridge/lib:/userdata/dev_ws/install/ackermann_msgs/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/lib/:/usr/lib/aarch64-linux-gnu:/lib/aarch64-linux-gnu:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/lib/gstreamer'), ('BROWSER', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/root/llama.cpp'), ('TERM_PROGRAM_VERSION', '1.106.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/0/vscode-ipc-44af9eee-ccd2-417a-b56e-7d2074dfdb93.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('COLORTERM', 'truecolor'), ('DEBUGINFOD_URLS', ''), ('TROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/root/opencv_scan_matcher/install:/userdata/dev_ws/src/origincar/install:/userdata/dev_ws/install:/root/VLMmodel_ws/install:/root/qrcode_decoding/install:/root/lidar_ws/install:/root/slam_test_ws/install:/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/local/bin/colcon'), ('ROS_VERSION', '2'), ('OPENSSL_CONF', '/etc/ssl/openssl.cnf'), ('CLAUDE_CODE_SSE_PORT', '25730'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/bin/remote-cli:/root/bin:/opt/tros/humble/bin:/opt/ros/humble/bin:/root/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/hobot/bin:/app/bin:/middleware/bin:/var/busybox:/usr/local/sbin:/usr/local/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_INJECTION', '1'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/0/vscode-git-7b55dd088d.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/root/qrcode_decoding/install/qrcode_decoding:/root/opencv_scan_matcher/install/opencv_scan_matcher:/userdata/dev_ws/src/origincar/install/utils:/userdata/dev_ws/src/origincar/install/origincar_base:/userdata/dev_ws/src/origincar/install/serial:/userdata/dev_ws/src/origincar/install/origincar_msg:/userdata/dev_ws/src/origincar/install/origincar_description:/userdata/dev_ws/src/origincar/install/origincar_bringup:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930:/userdata/dev_ws/src/origincar/install/ackermann_msgs:/root/VLMmodel_ws/install/large_model:/root/ros2_ws/install/nodes:/root/ros2_ws/install/nav_pkg:/root/ros2_ws/install/nav_application:/root/lidar_ws/install/lslidar_driver:/root/lidar_ws/install/lslidar_msgs:/root/slam_test_ws/install/slam_pkg:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/serial:/userdata/dev_ws/install/rf2o_laser_odometry:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/cobridge:/userdata/dev_ws/install/ble_start:/userdata/dev_ws/install/ackermann_msgs:/opt/tros/humble:/opt/ros/humble'), ('VSCODE_STABLE', '1'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('GST_PLUGIN_PATH', '/usr/hobot/lib/gst-plugins'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('VSCODE_NONCE', '358577fd-9b42-48d1-9c46-c49d52006209'), ('PWD', '/root/hobot_llamacpp/build/hobot_llamacpp'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.43.21 40540 192.168.43.23 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/userdata/dev_ws/src/origincar/install/origincar_base/local/lib/python3.10/dist-packages:/userdata/dev_ws/src/origincar/install/origincar_msg/local/lib/python3.10/dist-packages:/userdata/dev_ws/src/origincar/install/ackermann_msgs/local/lib/python3.10/dist-packages:/root/VLMmodel_ws/install/large_model/lib/python3.10/site-packages:/root/lidar_ws/install/lslidar_msgs/local/lib/python3.10/dist-packages:/userdata/dev_ws/build/voice_speaker_pkg:/userdata/dev_ws/install/voice_speaker_pkg/lib/python3.10/site-packages:/userdata/dev_ws/install/voice_pkg/lib/python3.10/site-packages:/userdata/dev_ws/install/origincar_base/local/lib/python3.10/dist-packages:/userdata/dev_ws/install/origincar_msg/local/lib/python3.10/dist-packages:/userdata/dev_ws/build/ble_start:/userdata/dev_ws/install/ble_start/lib/python3.10/site-packages:/userdata/dev_ws/install/ackermann_msgs/local/lib/python3.10/dist-packages:/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('TZ', 'CST-08:00'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('LD_HWCAP_MASK', '0x00000000'), ('CMAKE_PREFIX_PATH', '/root/qrcode_decoding/install/qrcode_decoding:/root/opencv_scan_matcher/install/opencv_scan_matcher:/userdata/dev_ws/src/origincar/install/utils:/userdata/dev_ws/src/origincar/install/origincar_base:/userdata/dev_ws/src/origincar/install/serial:/userdata/dev_ws/src/origincar/install/origincar_msg:/userdata/dev_ws/src/origincar/install/origincar_description:/userdata/dev_ws/src/origincar/install/origincar_bringup:/userdata/dev_ws/src/origincar/install/deptrum-ros-driver-aurora930:/userdata/dev_ws/src/origincar/install/ackermann_msgs:/root/ros2_ws/install/nodes:/root/ros2_ws/install/nav_pkg:/root/ros2_ws/install/nav_application:/root/lidar_ws/install/lslidar_driver:/root/lidar_ws/install/lslidar_msgs:/root/slam_test_ws/install/slam_pkg:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/serial:/userdata/dev_ws/install/rf2o_laser_odometry:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/cobridge:/userdata/dev_ws/install/ackermann_msgs:/root/VLMmodel_ws/install/large_model:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[52.155305] (hobot_llamacpp) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[52.155704] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp\n'}
+[52.161564] (hobot_llamacpp) StdoutLine: {'line': b'-- Set runtime path of "/root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp" to ""\n'}
+[52.161872] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config\n'}
+[52.162129] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg\n'}
+[52.163827] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt\n'}
+[52.164388] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch\n'}
+[52.164608] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py\n'}
+[52.164991] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py\n'}
+[52.165415] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py\n'}
+[52.165959] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py\n'}
+[52.166703] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp\n'}
+[52.167109] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp\n'}
+[52.167589] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh\n'}
+[52.167887] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv\n'}
+[52.168140] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh\n'}
+[52.168431] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv\n'}
+[52.168702] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash\n'}
+[52.169002] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh\n'}
+[52.169343] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh\n'}
+[52.169671] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv\n'}
+[52.169938] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv\n'}
+[52.170392] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp\n'}
+[52.170699] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake\n'}
+[52.170917] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake\n'}
+[52.171179] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml\n'}
+[52.172395] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/libggml-cpu.so\n'}
+[52.174030] (hobot_llamacpp) StdoutLine: {'line': b'-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml-cpu.so" to ""\n'}
+[52.174218] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/libggml.so\n'}
+[52.175039] (hobot_llamacpp) StdoutLine: {'line': b'-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml.so" to ""\n'}
+[52.175285] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml.h\n'}
+[52.175683] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-cpu.h\n'}
+[52.175927] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-alloc.h\n'}
+[52.176142] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-backend.h\n'}
+[52.176384] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-blas.h\n'}
+[52.176600] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-cann.h\n'}
+[52.176820] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-cuda.h\n'}
+[52.177053] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-kompute.h\n'}
+[52.177264] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-opt.h\n'}
+[52.177492] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-metal.h\n'}
+[52.177709] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-rpc.h\n'}
+[52.177971] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-sycl.h\n'}
+[52.178260] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/ggml-vulkan.h\n'}
+[52.178491] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/gguf.h\n'}
+[52.178856] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/libggml-base.so\n'}
+[52.180702] (hobot_llamacpp) StdoutLine: {'line': b'-- Set runtime path of "/root/hobot_llamacpp/install/lib/libggml-base.so" to ""\n'}
+[52.180996] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake\n'}
+[52.181268] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake\n'}
+[52.181858] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/libllama.so\n'}
+[52.185681] (hobot_llamacpp) StdoutLine: {'line': b'-- Set runtime path of "/root/hobot_llamacpp/install/lib/libllama.so" to ""\n'}
+[52.185999] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/llama.h\n'}
+[52.186310] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/include/llama-cpp.h\n'}
+[52.186770] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake\n'}
+[52.187008] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake\n'}
+[52.187389] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py\n'}
+[52.188178] (hobot_llamacpp) StdoutLine: {'line': b'-- Installing: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc\n'}
+[52.190546] (hobot_llamacpp) CommandEnded: {'returncode': 0}
+[52.227340] (-) TimerEvent: {}
+[52.259991] (hobot_llamacpp) JobEnded: {'identifier': 'hobot_llamacpp', 'rc': 0}
+[52.261966] (-) EventReactorShutdown: {}

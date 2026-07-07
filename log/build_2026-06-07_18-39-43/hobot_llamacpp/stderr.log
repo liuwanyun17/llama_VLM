@@ -1,0 +1,61 @@
+[0musing shared mem[0m
+[0mbuild platform S100[0m
+[0mPREFIX_PATH is s100[0m
+[0mSYS_ROOT is [0m
+gmake[2]: *** No rule to make target '../../llama.cpp/build/common/libcommon.a', needed by 'hobot_llamacpp'.  Stop.
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:40[m[K,
+                 from [01m[K/root/hobot_llamacpp/src/main.cpp:17[m[K:
+[01m[K/root/hobot_llamacpp/include/cli.h:71:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid print_usage(int, char**)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   71 | static void [01;35m[Kprint_usage[m[K(int argc, char ** argv) {
+      |             [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:69:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kneed_insert_eot[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   69 | static bool [01;35m[Kneed_insert_eot[m[K = false;
+      |             [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:68:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kis_interacting[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   68 | static bool [01;35m[Kis_interacting[m[K  = false;
+      |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:67:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_output_tokens[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   67 | static std::vector<llama_token> * [01;35m[Kg_output_tokens[m[K;
+      |                                   [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:66:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_output_ss[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   66 | static std::ostringstream       * [01;35m[Kg_output_ss[m[K;
+      |                                   [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:65:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_input_tokens[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   65 | static std::vector<llama_token> * [01;35m[Kg_input_tokens[m[K;
+      |                                   [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:64:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_params[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   64 | static common_params            * [01;35m[Kg_params[m[K;
+      |                                   [01;35m[K^~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:63:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_smpl[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   63 | static common_sampler          ** [01;35m[Kg_smpl[m[K;
+      |                                   [01;35m[K^~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:62:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_model[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   62 | static llama_model             ** [01;35m[Kg_model[m[K;
+      |                                   [01;35m[K^~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:61:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kg_ctx[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   61 | static llama_context           ** [01;35m[Kg_ctx[m[K;
+      |                                   [01;35m[K^~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:59:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KDEFAULT_SYSTEM_MESSAGE[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   59 | static const char * [01;35m[KDEFAULT_SYSTEM_MESSAGE[m[K = "You are a helpful assistant";
+      |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:57:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_END[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   57 | static const char* [01;35m[KIMG_BASE64_TAG_END[m[K = "\">";
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:56:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_BEGIN[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   56 | static const char* [01;35m[KIMG_BASE64_TAG_BEGIN[m[K = "<img src=\"data:image/jpeg;base64,";
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5[m[K,
+                 from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:36[m[K,
+                 from [01m[K/root/hobot_llamacpp/src/main.cpp:17[m[K:
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_ends_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  492 | static bool [01;35m[Kstring_ends_with[m[K(const std::string & str,
+      |             [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_starts_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  487 | static bool [01;35m[Kstring_starts_with[m[K(const std::string & str,
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::vector<BufferT> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>][m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  472 | std::vector<std::string> [01;35m[Kstring_split<std::string>[m[K(const std::string & input, char separator)
+      |                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[1]: *** [CMakeFiles/Makefile2:226: CMakeFiles/hobot_llamacpp.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

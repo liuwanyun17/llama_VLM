@@ -1,0 +1,120 @@
+[0.273s] DEBUG:colcon:Command line arguments: ['/usr/local/bin/colcon', 'build', '--merge-install']
+[0.273s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=True, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffa2de6d70>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa2f391b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa2f391b0>>)
+[0.360s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.361s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/root/hobot_llamacpp'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.422s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'hobot_llamacpp'
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_target' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'hobot_llamacpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.464s] DEBUG:colcon.colcon_core.verb:Building package 'hobot_llamacpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/hobot_llamacpp/build/hobot_llamacpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/hobot_llamacpp/install', 'merge_install': True, 'path': '/root/hobot_llamacpp', 'symlink_install': False, 'test_result_base': None}
+[0.464s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.468s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.468s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/root/hobot_llamacpp' with build type 'ament_cmake'
+[0.468s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/root/hobot_llamacpp'
+[0.473s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.473s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.473s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.498s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[62.585s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /root/hobot_llamacpp/build/hobot_llamacpp -- -j6 -l6
+[62.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/hobot_llamacpp/build/hobot_llamacpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+[62.640s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hobot_llamacpp)
+[62.641s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/hobot_llamacpp/build/hobot_llamacpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/userdata/dev_ws/install/voice_speaker_pkg:/userdata/dev_ws/install/voice_pkg:/userdata/dev_ws/install/ble_start:/root/VLMmodel_ws/install/large_model:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /root/hobot_llamacpp/build/hobot_llamacpp
+[62.645s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install' for CMake module files
+[62.646s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install' for CMake config files
+[62.646s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'cmake_prefix_path')
+[62.647s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.ps1'
+[62.648s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.dsv'
+[62.649s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.sh'
+[62.651s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib'
+[62.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'ld_library_path_lib')
+[62.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.ps1'
+[62.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.dsv'
+[62.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.sh'
+[62.655s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/bin'
+[62.655s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'path')
+[62.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.ps1'
+[62.656s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.dsv'
+[62.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.sh'
+[62.658s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib/pkgconfig/hobot_llamacpp.pc'
+[62.660s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib/python3.10/site-packages'
+[62.661s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/bin'
+[62.661s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'pythonscriptspath')
+[62.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.ps1'
+[62.663s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.dsv'
+[62.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.sh'
+[62.665s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.ps1'
+[62.668s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv'
+[62.669s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.sh'
+[62.671s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.bash'
+[62.672s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.zsh'
+[62.674s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/hobot_llamacpp/install/share/colcon-core/packages/hobot_llamacpp)
+[62.675s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hobot_llamacpp)
+[62.676s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install' for CMake module files
+[62.677s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install' for CMake config files
+[62.677s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'cmake_prefix_path')
+[62.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.ps1'
+[62.678s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.dsv'
+[62.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/cmake_prefix_path.sh'
+[62.680s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib'
+[62.681s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'ld_library_path_lib')
+[62.681s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.ps1'
+[62.682s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.dsv'
+[62.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/ld_library_path_lib.sh'
+[62.684s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/bin'
+[62.684s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'path')
+[62.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.ps1'
+[62.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.dsv'
+[62.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/path.sh'
+[62.687s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib/pkgconfig/hobot_llamacpp.pc'
+[62.688s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/lib/python3.10/site-packages'
+[62.688s] Level 1:colcon.colcon_core.environment:checking '/root/hobot_llamacpp/install/bin'
+[62.688s] Level 1:colcon.colcon_core.shell:create_environment_hook('hobot_llamacpp', 'pythonscriptspath')
+[62.689s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.ps1'
+[62.690s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.dsv'
+[62.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/hobot_llamacpp/install/share/hobot_llamacpp/hook/pythonscriptspath.sh'
+[62.692s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.ps1'
+[62.694s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv'
+[62.695s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.sh'
+[62.697s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.bash'
+[62.698s] INFO:colcon.colcon_core.shell:Creating package script '/root/hobot_llamacpp/install/share/hobot_llamacpp/package.zsh'
+[62.699s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/hobot_llamacpp/install/share/colcon-core/packages/hobot_llamacpp)
+[62.699s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[62.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[62.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[62.700s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[62.701s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[62.702s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/hobot_llamacpp/install/local_setup.ps1'
+[62.704s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/hobot_llamacpp/install/_local_setup_util_ps1.py'
+[62.707s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/hobot_llamacpp/install/setup.ps1'
+[62.712s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/hobot_llamacpp/install/local_setup.sh'
+[62.714s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/hobot_llamacpp/install/_local_setup_util_sh.py'
+[62.715s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/hobot_llamacpp/install/setup.sh'
+[62.720s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/hobot_llamacpp/install/local_setup.bash'
+[62.721s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/hobot_llamacpp/install/setup.bash'
+[62.726s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/hobot_llamacpp/install/local_setup.zsh'
+[62.728s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/hobot_llamacpp/install/setup.zsh'

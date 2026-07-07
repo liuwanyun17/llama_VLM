@@ -1,0 +1,66 @@
+In file included from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:26[m[K:
+[01m[K/root/hobot_llamacpp/include/image_utils.h:34:[m[K [01;35m[Kwarning: [m[K"ALIGN_64" redefined
+   34 | #define ALIGN_64(w) ALIGNED_2E(w, 64U)
+      | 
+In file included from [01m[K/opt/tros/humble/include/easy_dnn/model_infer_task.h:31[m[K,
+                 from [01m[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:33[m[K,
+                 from [01m[K/opt/tros/humble/include/dnn_node/dnn_node.h:22[m[K,
+                 from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:23[m[K:
+[01m[K/opt/tros/humble/include/easy_dnn/task.h:44:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+   44 | #define ALIGN_64(value) ALIGN(value, 64)
+      | 
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::GetTextIndex(std::vector<std::__cxx11::basic_string<char> >&, std::vector<int>&, std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:273:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuser_prompt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  273 |       [01;35m[Kstd::vector<std::string>& user_prompt[m[K,
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:274:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kindexs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  274 |       [01;35m[Kstd::vector<int>& indexs[m[K,
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:275:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktarget_texts[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  275 |       [01;35m[Kstd::vector<std::string>& target_texts[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::Chat()[m[K’:
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:981:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_embd_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  981 |           int [01;35m[Kmax_embd_size[m[K = n_ctx - 4;
+      |               [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:1128:35:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+ 1128 |                 for (int j = 0; [01;35m[Kj < his_strings.size()[m[K; j++) {
+      |                                 [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:913:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_i[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  913 |   int [01;35m[Kga_i[m[K = 0;
+      |       [01;35m[K^~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:916:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kga_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  916 |   const int [01;35m[Kga_w[m[K = params.grp_attn_w;
+      |             [01;35m[K^~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:969:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  969 |   bool [01;35m[Kstart[m[K = true;
+      |        [01;35m[K^~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:974:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kis_repeat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  974 |   bool [01;35m[Kis_repeat[m[K = false;
+      |        [01;35m[K^~~~~~~~~[m[K
+In file included from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:41[m[K,
+                 from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[01m[K/root/hobot_llamacpp/include/cli.h:[m[K At global scope:
+[01m[K/root/hobot_llamacpp/include/cli.h:57:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_END[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   57 | static const char* [01;35m[KIMG_BASE64_TAG_END[m[K = "\">";
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/include/cli.h:56:20:[m[K [01;35m[Kwarning: [m[K‘[01m[KIMG_BASE64_TAG_BEGIN[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   56 | static const char* [01;35m[KIMG_BASE64_TAG_BEGIN[m[K = "<img src=\"data:image/jpeg;base64,";
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/hobot_llamacpp/llama.cpp/common/sampling.h:5[m[K,
+                 from [01m[K/root/hobot_llamacpp/include/llamacpp_node.h:37[m[K,
+                 from [01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:27[m[K:
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:492:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_ends_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  492 | static bool [01;35m[Kstring_ends_with[m[K(const std::string & str,
+      |             [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:487:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbool string_starts_with(const string&, const string&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  487 | static bool [01;35m[Kstring_starts_with[m[K(const std::string & str,
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/llama.cpp/common/common.h:472:26:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::vector<_RealType> string_split(const string&, char) [with T = std::__cxx11::basic_string<char>][m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  472 | std::vector<std::string> [01;35m[Kstring_split<std::string>[m[K(const std::string & input, char separator)
+      |                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:[m[K In member function ‘[01m[Kint LlamaCppNode::Chat()[m[K’:
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:687:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Kargc[m[K’ is used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized-Wuninitialized]8;;[m[K]
+  687 |   if (![01;35m[Kcommon_params_parse(argc, argv, params, LLAMA_EXAMPLE_MAIN, print_usage)[m[K) {
+      |        [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/hobot_llamacpp/src/llamacpp_node.cpp:687:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Kargv[m[K’ is used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wuninitialized-Wuninitialized]8;;[m[K]

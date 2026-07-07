@@ -1,0 +1,59 @@
+[ 17%] Built target ggml-base
+[ 39%] Built target ggml-cpu
+[ 43%] Built target ggml
+[ 84%] Built target llama
+[100%] Built target hobot_llamacpp
+-- Install configuration: "Release"
+-- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/hobot_llamacpp
+-- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config
+-- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/image2.jpg
+-- Up-to-date: /root/hobot_llamacpp/install/lib/hobot_llamacpp/config/system_prompt.txt
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/vlm_bringup.launch.py
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_vlm.launch.py
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/dosod.launch.py
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/__pycache__/vlm_bringup.launch.cpython-310.pyc
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/llama_llm.launch.py
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/launch/ali.launch.py
+-- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/package_run_dependencies/hobot_llamacpp
+-- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/parent_prefix_path/hobot_llamacpp
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.sh
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.sh
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/environment/path.dsv
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.bash
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.sh
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.zsh
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/local_setup.dsv
+-- Installing: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.dsv
+-- Up-to-date: /root/hobot_llamacpp/install/share/ament_index/resource_index/packages/hobot_llamacpp
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/cmake/hobot_llamacppConfig-version.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/share/hobot_llamacpp/package.xml
+-- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-cpu.so
+-- Up-to-date: /root/hobot_llamacpp/install/lib/libggml.so
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cpu.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-alloc.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-backend.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-blas.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cann.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-cuda.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-kompute.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-opt.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-metal.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-rpc.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-sycl.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/ggml-vulkan.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/gguf.h
+-- Up-to-date: /root/hobot_llamacpp/install/lib/libggml-base.so
+-- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-config.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/ggml/ggml-version.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/lib/libllama.so
+-- Up-to-date: /root/hobot_llamacpp/install/include/llama.h
+-- Up-to-date: /root/hobot_llamacpp/install/include/llama-cpp.h
+-- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-config.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/lib/cmake/llama/llama-version.cmake
+-- Up-to-date: /root/hobot_llamacpp/install/bin/convert_hf_to_gguf.py
+-- Up-to-date: /root/hobot_llamacpp/install/lib/pkgconfig/llama.pc
